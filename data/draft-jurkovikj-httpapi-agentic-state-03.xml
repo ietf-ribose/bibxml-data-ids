@@ -1,0 +1,27 @@
+<reference anchor="I-D.jurkovikj-httpapi-agentic-state" target="https://datatracker.ietf.org/doc/html/draft-jurkovikj-httpapi-agentic-state-03">
+  <front>
+    <title>HTTP Profile for Conditional Updates to Shared Resource State (Agentic State Transfer)</title>
+    <seriesInfo name="Internet-Draft" value="draft-jurkovikj-httpapi-agentic-state-03"/>
+    <author initials="A." surname="Jurkovikj" fullname="Antun Jurkovikj"/>
+    <date day="28" month="November" year="2026"/>
+    <abstract>
+      <t>HTTP applications frequently expose one logical object through
+   several representations or resources.  Ordinary HTTP entity tags
+   identify selected representations; they do not, by themselves,
+   provide a conditional-update mechanism spanning different request
+   targets.
+
+   This Experimental document specifies Agentic State Transfer (AST), an
+   HTTP profile for preventing lost updates to shared application state.
+   It designates one State-Bearing Resource for each concurrency domain
+   and requires every Core protected mutation to target that resource
+   using the strong ETag of its State-Bearing Representation in the
+   standard If-Match field.
+
+   The profile also defines all-writer atomicity, strict nonmutating
+   failure, deferred-commit protection, reconciliation after conflict,
+   state discovery, cache and representation constraints, and security
+   requirements.  It uses only existing HTTP conditional request fields.</t>
+    </abstract>
+  </front>
+</reference>
