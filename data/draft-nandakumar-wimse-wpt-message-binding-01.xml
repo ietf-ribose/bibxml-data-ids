@@ -1,0 +1,29 @@
+<reference anchor="I-D.nandakumar-wimse-wpt-message-binding" target="https://datatracker.ietf.org/doc/html/draft-nandakumar-wimse-wpt-message-binding-01">
+  <front>
+    <title>Message Binding for Workload Proof Tokens</title>
+    <seriesInfo name="Internet-Draft" value="draft-nandakumar-wimse-wpt-message-binding-01"/>
+    <author initials="S." surname="Nandakumar" fullname="Suhas Nandakumar">
+      <organization>Cisco</organization>
+    </author>
+    <author initials="C. F." surname="Jennings" fullname="Cullen Fluffy Jennings">
+      <organization>Cisco Systems</organization>
+    </author>
+    <date day="29" month="November" year="2026"/>
+    <abstract>
+      <t>The WIMSE Workload Proof Token (WPT) proves possession of a
+   workload's key for an HTTP request and binds the tokens that travel
+   with it.  However, workloads also send messages that are not HTTP
+   requests, such as messages through publish-subscribe brokers or over
+   WebSocket connections, often through intermediaries that terminate
+   TLS.  Such a message has no HTTP request for the proof to bind to,
+   and the intermediaries that forward it do not verify the proof.
+
+   The purpose of this specification is to define how a WPT is carried
+   in such a message, a claim that binds the WPT to the content of the
+   message, and a claim that echoes a nonce supplied by the verifier.
+   This specification also defines a registry of message
+   canonicalization profiles, with a profile for JSON messages, and
+   allows the same claims in an SD-JWT Key Binding JWT.</t>
+    </abstract>
+  </front>
+</reference>

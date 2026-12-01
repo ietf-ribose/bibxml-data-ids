@@ -1,0 +1,35 @@
+<reference anchor="I-D.tokita-ntp-era-handling" target="https://datatracker.ietf.org/doc/html/draft-tokita-ntp-era-handling-00">
+  <front>
+    <title>NTP Era Estimation and the 2036 Rollover: Guidance for Implementers and Operators</title>
+    <seriesInfo name="Internet-Draft" value="draft-tokita-ntp-era-handling-00"/>
+    <author initials="H." surname="&#x4E45;&#x5FD7;" fullname="&#x9D07;&#x7530; &#x4E45;&#x5FD7;">
+      <organization>Jikoku Mondai Kenkyujo (Time Issues Research Institute)</organization>
+    </author>
+    <date day="30" month="November" year="2026"/>
+    <abstract>
+      <t>The Network Time Protocol (NTP) timestamp format carries a 32-bit
+   seconds field counted from 1 January 1900.  This field wraps on 7
+   February 2036 at 06:28:16 UTC, at the end of "era 0".  The era number
+   is not exchanged in the protocol.  RFC 5905 notes that eras "can be
+   derived from external means, such as the filesystem or dedicated
+   hardware", but it gives no procedure for deciding the era of a
+   timestamp received on the wire, and the simpler convention that RFC
+   4330 described for this purpose was not carried forward.  As a
+   result, implementations differ: some estimate the era correctly, some
+   assume era 0, and some reject the roughly 136-year offset that a
+   rollover produces in the same way they would reject a fault or an
+   attack.
+
+   This document gives concrete guidance: a reference-based era
+   estimation procedure for clients and servers, rules for the cold-
+   start case (a device that boots after the rollover with an unset or
+   default clock, which is common in embedded equipment without a
+   battery-backed real-time clock), a test method based on serving era-
+   boundary timestamps from a configurable virtual-clock NTP server, and
+   operational guidance for inventories and monitoring.  The guidance is
+   addressed to the installed base of NTPv4 and SNTP implementations,
+   which will remain in service across the 2036 rollover regardless of
+   the progress of any successor protocol version.</t>
+    </abstract>
+  </front>
+</reference>

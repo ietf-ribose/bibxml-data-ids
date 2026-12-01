@@ -1,0 +1,20 @@
+<reference anchor="I-D.schneider-dnsbl-results" target="https://datatracker.ietf.org/doc/html/draft-schneider-dnsbl-results-00">
+  <front>
+    <title>The DNSBL-Results Message Header Field</title>
+    <seriesInfo name="Internet-Draft" value="draft-schneider-dnsbl-results-00"/>
+    <author initials="M." surname="Schneider" fullname="Matthew Schneider">
+      <organization>Threat InSites Inc.</organization>
+    </author>
+    <date day="29" month="November" year="2026"/>
+    <abstract>
+      <t>This document defines a new message header field, "DNSBL-Results",
+   for conveying the results of DNS-based Blocklist (DNSBL) and
+   reputation queries (such as IP, domain, bulk checksum, and
+   cryptographic hash evaluations) performed by a Message Transfer Agent
+   (MTA) or edge filter.  By standardizing this telemetry transport,
+   downstream content filters and Local Delivery Agents (LDAs) can
+   consume edge reputation data without performing redundant lookups,
+   thereby reducing latency, network overhead, and DNS zone load.</t>
+    </abstract>
+  </front>
+</reference>

@@ -1,0 +1,23 @@
+<reference anchor="I-D.mrajesh-spring-srv6-vxlan-interworking" target="https://datatracker.ietf.org/doc/html/draft-mrajesh-spring-srv6-vxlan-interworking-00">
+  <front>
+    <title>Segment Routing over IPv6 (SRv6) and Virtual eXtensible Local Area Network (VXLAN) Service Interworking</title>
+    <seriesInfo name="Internet-Draft" value="draft-mrajesh-spring-srv6-vxlan-interworking-00"/>
+    <author initials="R." surname="Manur" fullname="Rajesh Manur"/>
+    <author initials="S." surname="Ramprasad" fullname="Santhanakrishnan, Ramprasad"/>
+    <author initials="S." surname="Hegde" fullname="Shraddha Hegde"/>
+    <date day="30" month="November" year="2026"/>
+    <abstract>
+      <t>This document specifies Option B-style service interworking between
+   Segment Routing over IPv6 (SRv6) and Virtual eXtensible Local Area
+   Network (VXLAN) domains.  It defines three SRv6 endpoint behaviors
+   that decapsulate an SRv6 packet and encapsulate its payload in
+   VXLAN: End.DXV4 for IPv4 Layer 3 VPN or Ethernet VPN (EVPN)
+   services, End.DXV6 for IPv6 Layer 3 VPN or EVPN services, and
+   End.DXV2 for Layer 2 virtual services.  Each behavior uses a VXLAN
+   Network Identifier (VNI)
+   associated with the local Segment Identifier (SID).  It also
+   describes VXLAN-to-SRv6 service interworking, which requires no new
+   SRv6 endpoint behavior or SID.</t>
+    </abstract>
+  </front>
+</reference>
