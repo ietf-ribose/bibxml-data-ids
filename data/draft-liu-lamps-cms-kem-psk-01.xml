@@ -1,0 +1,31 @@
+<reference anchor="I-D.liu-lamps-cms-kem-psk" target="https://datatracker.ietf.org/doc/html/draft-liu-lamps-cms-kem-psk-01">
+  <front>
+    <title>Using Key Encapsulation Mechanisms with External Pre-Shared Keys in the Cryptographic Message Syntax (CMS)</title>
+    <seriesInfo name="Internet-Draft" value="draft-liu-lamps-cms-kem-psk-01"/>
+    <author initials="P." surname="Liu" fullname="Penghui Liu">
+      <organization>Pengcheng Laboratory</organization>
+    </author>
+    <author initials="R." surname="Yang" fullname="Rongwei Yang">
+      <organization>Pengcheng Laboratory</organization>
+    </author>
+    <author initials="X." surname="Liu" fullname="Xiang Liu">
+      <organization>Pengcheng Laboratory</organization>
+    </author>
+    <author initials="Y." surname="Zhang" fullname="Yu Zhang">
+      <organization>Pengcheng Laboratory</organization>
+    </author>
+    <author initials="W." surname="Zhang" fullname="Weizhe Zhang">
+      <organization>Pengcheng Laboratory</organization>
+    </author>
+    <date day="01" month="December" year="2026"/>
+    <abstract>
+      <t>This document updates RFC 8696 by adding a KEM-with-PSK recipient
+   mechanism alongside its key-transport-with-PSK and key-agreement-
+   with-PSK mechanisms.  It uses a KEM shared secret as the input keying
+   material to the existing key derivation procedure and includes the
+   external PSK in the locally constructed CMSORIforPSKOtherInfo.  It
+   adds a keyMgmtAlgType value and a CMS OtherRecipientInfo type.  It
+   does not define a new KDF or select a mandatory algorithm suite.</t>
+    </abstract>
+  </front>
+</reference>

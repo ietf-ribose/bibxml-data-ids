@@ -1,0 +1,24 @@
+<reference anchor="I-D.chandra-wimse-partition-tolerant-renewal" target="https://datatracker.ietf.org/doc/html/draft-chandra-wimse-partition-tolerant-renewal-01">
+  <front>
+    <title>Extend-Only, Threshold-Attested Authority Renewal for Partitioned Agent Meshes</title>
+    <seriesInfo name="Internet-Draft" value="draft-chandra-wimse-partition-tolerant-renewal-01"/>
+    <author initials="S." surname="Chandra" fullname="Sharath Chandra">
+      <organization>StellarMinds.ai</organization>
+    </author>
+    <date day="01" month="December" year="2026"/>
+    <abstract>
+      <t>During a network partition, a workload may lose contact with its
+   credential issuer before it can obtain a fresh credential.  This
+   experiment lets an issuer authorize a named peer set in advance to
+   extend existing authority for a bounded time.  A quorum signs
+   attestations bound to the request, the credential, and the issuer's
+   manifest.  An adopting relying party verifies the chain and enforces
+   the original scope and a lifetime ceiling.  Optional controls bound
+   per-round extensions, the age of health observations, and the age of
+   signed revocation-feed heads.  For witnessed feeds, a bound on
+   continued acceptance starts when enough honest witnesses have
+   observed a revocation.  A revocation hidden from all trusted
+   observers cannot be enforced from the chain alone.</t>
+    </abstract>
+  </front>
+</reference>

@@ -1,0 +1,28 @@
+<reference anchor="I-D.geng-grow-bmp-pre-established-diag" target="https://datatracker.ietf.org/doc/html/draft-geng-grow-bmp-pre-established-diag-00">
+  <front>
+    <title>Mechanisms for Diagnosing Pre-Established BGP Session Failures Using the BGP Monitoring Protocol</title>
+    <seriesInfo name="Internet-Draft" value="draft-geng-grow-bmp-pre-established-diag-00"/>
+    <author initials="N." surname="Geng" fullname="Nan Geng">
+      <organization>Huawei Technologies</organization>
+    </author>
+    <author initials="S." surname="Zhuang" fullname="Shunwan Zhuang">
+      <organization>Huawei Technologies</organization>
+    </author>
+    <author initials="H." surname="Wang" fullname="Haibo Wang">
+      <organization>Huawei Technologies</organization>
+    </author>
+    <date day="01" month="December" year="2026"/>
+    <abstract>
+      <t>The BGP Monitoring Protocol (BMP), defined in RFC 7854, is widely
+   used to monitor BGP session states and routing information.  However,
+   standard BMP implementations restrict reporting to sessions that have
+   reached the "Established" state, leaving a complete visibility blind
+   spot when BGP sessions encounter initialization failures (such as TCP
+   handshake timeouts, ACL drops, or configuration mismatches) while
+   lingering in pre-Established states (Connect, Active, OpenSent, or
+   OpenConfirm).  This document defines three alternative architectural
+   options to stream pre-established session failures and transient
+   diagnostic contexts via BMP.</t>
+    </abstract>
+  </front>
+</reference>

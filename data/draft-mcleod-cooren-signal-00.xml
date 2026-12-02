@@ -1,0 +1,25 @@
+<reference anchor="I-D.mcleod-cooren-signal" target="https://datatracker.ietf.org/doc/html/draft-mcleod-cooren-signal-00">
+  <front>
+    <title>The Cooren Signal Protocol (CSP): An Authority-Gated, Coordination-Native Application-Layer Protocol</title>
+    <seriesInfo name="Internet-Draft" value="draft-mcleod-cooren-signal-00"/>
+    <author initials="R. S." surname="McLeod" fullname="R Scott McLeod">
+      <organization>McLeod Interactive Group LLC</organization>
+    </author>
+    <date day="01" month="December" year="2026"/>
+    <abstract>
+      <t>This document specifies the Cooren Signal Protocol (CSP), an
+   application-layer protocol in which coordination context and
+   authority are intrinsic to each protocol frame rather than layered
+   above a separate transport of opaque payloads.  CSP frames carry the
+   acting participant, the operation, a session identifier, and a chain
+   of custody that traces the participant's authority to a single root
+   of trust.  CSP endpoints are "deaf by default": a frame that fails
+   admission receives no response of any kind.  This document describes
+   the frame format, the two-gate admission model, the trust model, and
+   an interoperable reference behavior.  CSP is presented as
+   Experimental; a cross-host interoperating implementation has been
+   demonstrated, but the protocol has not undergone independent security
+   review or large-scale interoperability testing.</t>
+    </abstract>
+  </front>
+</reference>

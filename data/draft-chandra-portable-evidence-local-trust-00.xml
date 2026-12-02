@@ -1,0 +1,27 @@
+<reference anchor="I-D.chandra-portable-evidence-local-trust" target="https://datatracker.ietf.org/doc/html/draft-chandra-portable-evidence-local-trust-00">
+  <front>
+    <title>Portable Evidence, Local Trust: Trust Evaluation Across Federated Agent Networks</title>
+    <seriesInfo name="Internet-Draft" value="draft-chandra-portable-evidence-local-trust-00"/>
+    <author initials="S." surname="Chandra" fullname="Sharath Chandra">
+      <organization>StellarMinds.ai</organization>
+    </author>
+    <date day="01" month="December" year="2026"/>
+    <abstract>
+      <t>This document describes an architecture for carrying verifiable
+   behavioral evidence across independently governed agent networks
+   while leaving consequential trust decisions to the receiving domain.
+   It separates evidence portability from reputation portability.
+   Resolution determines where discovery begins; discovery identifies a
+   candidate capability; evidence-grounded trust evaluation determines
+   whether that candidate is acceptable for a particular action.  The
+   architecture does not define a global reputation algorithm or require
+   a single registry, discovery protocol, identity system, or trust
+   authority.
+
+   An optional receiving-domain profile makes this boundary testable for
+   one existing inline credential format.  A verifier checks a ledger
+   commitment, recomputes three signed quantities, and evaluates them
+   under its own corroborator and admission policies.</t>
+    </abstract>
+  </front>
+</reference>

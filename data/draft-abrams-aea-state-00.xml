@@ -1,0 +1,20 @@
+<reference anchor="I-D.abrams-aea-state" target="https://datatracker.ietf.org/doc/html/draft-abrams-aea-state-00">
+  <front>
+    <title>AEA-STATE/1: A Fixed-Length Single-Epoch State Record with Explicit Body, Frame, and Time-Scale Tags</title>
+    <seriesInfo name="Internet-Draft" value="draft-abrams-aea-state-00"/>
+    <author initials="J." surname="Abrams" fullname="Joshua Abrams">
+      <organization>Abrams Research Systems LLC</organization>
+    </author>
+    <date day="01" month="December" year="2026"/>
+    <abstract>
+      <t>This document describes AEA-STATE/1, a deterministic 136-octet binary
+   record for a single-epoch physical state.  The record makes explicit
+   the celestial body, epoch, atomic or dynamical time scale, and
+   coordinate reference frame, together with position, frame-relative
+   velocity, and orientation.  A SHA-256 digest over the first 104
+   octets provides integrity detection only; it is not authentication.
+   AEA-STATE/1 does not perform navigation, frame conversion, or time-
+   scale conversion.</t>
+    </abstract>
+  </front>
+</reference>

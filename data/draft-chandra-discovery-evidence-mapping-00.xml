@@ -1,0 +1,24 @@
+<reference anchor="I-D.chandra-discovery-evidence-mapping" target="https://datatracker.ietf.org/doc/html/draft-chandra-discovery-evidence-mapping-00">
+  <front>
+    <title>Preserving Verification Evidence Across Agent Discovery Formats</title>
+    <seriesInfo name="Internet-Draft" value="draft-chandra-discovery-evidence-mapping-00"/>
+    <author initials="S." surname="Chandra" fullname="Sharath Chandra">
+      <organization>StellarMinds.ai</organization>
+    </author>
+    <date day="01" month="December" year="2026"/>
+    <abstract>
+      <t>A discovery bridge can correctly verify a signed source record and
+   still produce a misleading result by translating a registry-scoped
+   identifier into a local identifier, supplying a default, or changing
+   the meaning of a signed field.  This document specifies an
+   experimental mapping record that travels with the source and target
+   representations.  It gives a receiver a procedure to verify, for an
+   individual discovery assertion, the identity being described, the
+   original publisher's evidence, the target value, and the field's
+   origin.  It defines a minimal interoperable pair of bindings and a
+   reproducible test vector.  The result concerns an assertion about a
+   discovery record.  An authorization or routing decision requires
+   additional local policy.</t>
+    </abstract>
+  </front>
+</reference>

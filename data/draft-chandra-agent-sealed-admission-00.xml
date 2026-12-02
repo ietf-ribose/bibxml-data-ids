@@ -1,0 +1,25 @@
+<reference anchor="I-D.chandra-agent-sealed-admission" target="https://datatracker.ietf.org/doc/html/draft-chandra-agent-sealed-admission-00">
+  <front>
+    <title>Provider-Sealed Admission Receipts for Agent Executor Replacement</title>
+    <seriesInfo name="Internet-Draft" value="draft-chandra-agent-sealed-admission-00"/>
+    <author initials="S." surname="Chandra" fullname="Sharath Chandra">
+      <organization>StellarMinds.ai</organization>
+    </author>
+    <date day="01" month="December" year="2026"/>
+    <abstract>
+      <t>An agent can lose its connection after sending a booking or
+   provisioning request.  Its replacement must determine whether the
+   provider admitted the original request before considering another
+   attempt.  This document specifies an experimental signed receipt for
+   that decision.  A participating provider closes a defined set of
+   admission paths to a retiring executor, resolves requests already
+   received on those paths and signs a bounded list of admitted
+   operation occurrences.  An owner checks the receipt against its
+   original job, provider profile, retired executor generation and
+   operation history.  The experiment distinguishes admission, scoped
+   evidence of non-entry, and unresolved or disputed cases.  It
+   specifies an interoperable receipt encoding, verification procedure
+   and conformance cases.</t>
+    </abstract>
+  </front>
+</reference>
