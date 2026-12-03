@@ -1,0 +1,29 @@
+<reference anchor="I-D.simon-moq-redundant-publishers" target="https://datatracker.ietf.org/doc/html/draft-simon-moq-redundant-publishers-00">
+  <front>
+    <title>Redundant Publishers for Media over QUIC</title>
+    <seriesInfo name="Internet-Draft" value="draft-simon-moq-redundant-publishers-00"/>
+    <author initials="G." surname="Simon" fullname="Gwendal Simon">
+      <organization>Quortex</organization>
+    </author>
+    <author initials="S." surname="Riedl" fullname="Steven Riedl">
+      <organization>Paramount</organization>
+    </author>
+    <date day="03" month="December" year="2026"/>
+    <abstract>
+      <t>Live streaming services run redundant encoders.  The copies of a
+   Track from two encoders are interchangeable, but they can differ in
+   bytes.  Media over QUIC Transport (MOQT) treats two different Objects
+   at the same Location as a malformed Track.  Therefore, a relay that
+   receives both copies ends the Track.  This document defines
+   REDUNDANT_PUBLISHERS, a Mandatory Track Property by which the
+   Original Publishers of a Track declare that their copies can differ.
+   A relay that supports the property delivers each Group from one
+   Original Publisher and continues the Track when one Original
+   Publisher fails.  Every Object carries PUBLISHER_TAG, an Object
+   Property that identifies its Original Publisher.  A relay uses the
+   tag to keep each Group from one Original Publisher across several
+   hops.  An optional Object Property, PUBLISHER_ROLE, lets a relay
+   prefer a main publisher.</t>
+    </abstract>
+  </front>
+</reference>

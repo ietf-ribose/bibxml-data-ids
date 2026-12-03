@@ -1,0 +1,36 @@
+<reference anchor="I-D.li-rtgwg-tte" target="https://datatracker.ietf.org/doc/html/draft-li-rtgwg-tte-03">
+  <front>
+    <title>Tactical Traffic Engineering (TTE)</title>
+    <seriesInfo name="Internet-Draft" value="draft-li-rtgwg-tte-03"/>
+    <author initials="C." surname="Barth" fullname="Colby Barth">
+      <organization>Hewlett Packard Enterprise</organization>
+    </author>
+    <author initials="T." surname="Li" fullname="Tony Li">
+      <organization>Hewlett Packard Enterprise</organization>
+    </author>
+    <author initials="A." surname="Smith" fullname="Andy Smith">
+      <organization>Arrcus</organization>
+    </author>
+    <author initials="B." surname="Wen" fullname="Bin Wen">
+      <organization>Comcast</organization>
+    </author>
+    <author initials="L." surname="Jalil" fullname="Luay Jalil">
+      <organization>Verizon</organization>
+    </author>
+    <date day="03" month="December" year="2026"/>
+    <abstract>
+      <t>Conventional traffic engineering (TE) methods, including RSVP-TE and
+   SR-TE, place traffic using estimates of ingress demand.  Unexpected
+   changes in demand or network availability can cause congestion that
+   persists while paths are recomputed.
+
+   This document describes tactical traffic engineering (TTE), a
+   complementary, threshold-driven mechanism that shifts traffic from
+   congested links to precomputed alternate paths and restores it when
+   utilization recovers.  TTE applies to RSVP-TE and SR: RSVP-TE can use
+   existing bypass or detour paths and signal the ingress to reoptimize,
+   while SR-TE can use applicable protection paths, such as TI-LFA.  TTE
+   complements, but does not replace, longer-term TE optimization.</t>
+    </abstract>
+  </front>
+</reference>

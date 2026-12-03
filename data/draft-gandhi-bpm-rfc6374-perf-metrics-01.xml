@@ -1,0 +1,29 @@
+<reference anchor="I-D.gandhi-bpm-rfc6374-perf-metrics" target="https://datatracker.ietf.org/doc/html/draft-gandhi-bpm-rfc6374-perf-metrics-01">
+  <front>
+    <title>Performance Metrics Registry Update for RFC 6374 Loss and Delay Metrics</title>
+    <seriesInfo name="Internet-Draft" value="draft-gandhi-bpm-rfc6374-perf-metrics-01"/>
+    <author initials="R." surname="Gandhi" fullname="Rakesh Gandhi">
+      <organization>Cisco Systems, Inc.</organization>
+    </author>
+    <author initials="R. F." surname="Foote" fullname="Richard &quot;Footer&quot; Foote">
+      <organization>Nokia</organization>
+    </author>
+    <date day="02" month="December" year="2026"/>
+    <abstract>
+      <t>RFC 6374 defines packet-loss and delay measurements for MPLS
+   networks, including one-way loss, loopback round-trip loss, and
+   direct and inferred loss measurement.  The metrics defined here use
+   the MPLS Generic Associated Channel Label (GAL) for transport.  This
+   document specifies four packet-loss metrics using the existing OWLoss
+   and RTLoss Metric Types: one-way loss count and ratio, and loopback
+   round-trip loss count and ratio.  It also specifies four delay
+   metrics following the template in RFC 8911: one-way delay, two-way
+   channel delay, round-trip delay using a DM response, and round-trip
+   delay using loopback.  It updates RFC 6374 and RFC 2681, and requests
+   that IANA add the eight performance metrics, add TWDelay to the
+   Metric Type name elements, add MPLS_GAL, DM, LM, and Loopback to the
+   SubTypeMethod name elements, and update references for the applicable
+   existing Metric Type elements.</t>
+    </abstract>
+  </front>
+</reference>

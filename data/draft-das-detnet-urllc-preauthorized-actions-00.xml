@@ -1,0 +1,37 @@
+<reference anchor="I-D.das-detnet-urllc-preauthorized-actions" target="https://datatracker.ietf.org/doc/html/draft-das-detnet-urllc-preauthorized-actions-00">
+  <front>
+    <title>Pre-Authorized Bounded Actions in the URLLC User Plane: Separating Slow Authorization from Fast Execution</title>
+    <seriesInfo name="Internet-Draft" value="draft-das-detnet-urllc-preauthorized-actions-00"/>
+    <author initials="S." surname="Das" fullname="Sangam Das">
+      <organization>Independent</organization>
+    </author>
+    <date day="02" month="December" year="2026"/>
+    <abstract>
+      <t>Ultra-reliable low-latency control (robots, motion control, grid
+   protection) cannot afford a fresh authorization round trip for every
+   command.  Existing networks handle this by authorizing a session or
+   flow at setup and then letting traffic through (5G sessions and QoS
+   flows, TSN stream reservation and per-stream filtering, DetNet
+   flows).  That is coarse: once permitted, a flow may carry any number
+   of commands.  This document describes a split in which a slow plane
+   issues a bounded authorization window (a number of acts, a time
+   interval, a parameter envelope) and a fast plane verifies each act
+   with pre-installed symmetric keys or hash chains and a local counter,
+   then reconciles with the slow plane.  It shows how to build the fast
+   plane with existing TSN and DetNet mechanisms, hardware MAC
+   functions, SmartNICs or FPGAs, and it says that no latency
+   measurement is offered and that existing session authorization
+   already solves the basic problem.
+
+   Related patent application.  This document is based on international
+   application PCT/IB2026/054453 (publication WO 2026/150381 A2), which
+   was published at WIPO PATENTSCOPE on 16 July 2026.  Full text:
+   https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2026150381
+   (also at https://patents.google.com/patent/WO2026150381A2/en).  The
+   application is a pending application only; nothing in this document
+   states or implies that any patent has been granted.  Check current
+   status only on official registers (WIPO PATENTSCOPE and national
+   patent offices).</t>
+    </abstract>
+  </front>
+</reference>
