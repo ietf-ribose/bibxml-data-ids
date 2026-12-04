@@ -1,0 +1,31 @@
+<reference anchor="I-D.nennemann-wimse-ect" target="https://datatracker.ietf.org/doc/html/draft-nennemann-wimse-ect-01">
+  <front>
+    <title>Execution Context Tokens for Distributed Agentic Workflows</title>
+    <seriesInfo name="Internet-Draft" value="draft-nennemann-wimse-ect-01"/>
+    <author initials="C." surname="Nennemann" fullname="Christian Nennemann">
+      <organization>Independent Researcher</organization>
+    </author>
+    <date day="03" month="December" year="2026"/>
+    <abstract>
+      <t>This document defines Execution Context Tokens (ECTs), a JWT-based
+   mechanism for recording task execution across distributed agentic
+   workflows.  Each ECT captures a single task, linked to predecessor
+   tasks through a directed acyclic graph (DAG).  ECTs are transported
+   in a new Execution-Context HTTP header field.  While designed for use
+   with the WIMSE architecture, ECTs are identity-framework agnostic and
+   can operate with any asymmetric key infrastructure including WIMSE
+   WIT/WPT, X.509 certificates, OAuth-based credentials, or plain JWK
+   Sets.
+
+   An ECT is a record of a task; it does not authorize anything.  It is
+   issued after the task has been performed or, for an action on an
+   external system, also before the action as a record of the attempt.
+   ECTs are intended to serve as verifiable evidence of execution, for
+   example in auditable or regulated deployments of AI-assisted
+   workflows.  ECTs support three assurance levels: Level 1 (unsigned
+   JSON), Level 2 (JOSE asymmetric signing), and Level 3 (JOSE signing
+   with an audit ledger), allowing deployments to choose the appropriate
+   trade-off between simplicity and the strength of the evidence.</t>
+    </abstract>
+  </front>
+</reference>

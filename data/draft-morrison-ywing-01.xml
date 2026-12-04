@@ -1,0 +1,29 @@
+<reference anchor="I-D.morrison-ywing" target="https://datatracker.ietf.org/doc/html/draft-morrison-ywing-01">
+  <front>
+    <title>Y-Wing: A Three-Family Hybrid Sealed Box</title>
+    <seriesInfo name="Internet-Draft" value="draft-morrison-ywing-01"/>
+    <author initials="B." surname="Morrison" fullname="Blake Morrison">
+      <organization>Alter Meridian Pty Ltd</organization>
+    </author>
+    <date day="03" month="December" year="2026"/>
+    <abstract>
+      <t>Data encrypted today can be recorded today and decrypted once any
+   algorithm protecting it is broken.  Some data must stay secret for
+   longer than anyone can vouch for a single family of mathematics.
+
+   This document specifies Y-Wing, a sealed box that encrypts one
+   message to one recipient under three key encapsulations from three
+   unrelated families at once: X25519 (elliptic curves), ML-KEM-1024
+   (module lattices) and HQC-5 (quasi-cyclic codes in the Hamming
+   metric).  The three shared secrets, every ciphertext and every public
+   key, the two post-quantum keys by their digests, are hashed with
+   SHA3-256, under a fixed label, into one content key.  That key seals
+   the message with XChaCha20-Poly1305.  With SHA3-256 modelled as a
+   random oracle, the content key stays secret while any one of the
+   three shared secrets stays unknown.  The document describes the
+   construction exactly as a running implementation builds it, byte for
+   byte, and states what its security argument covers and what it does
+   not.</t>
+    </abstract>
+  </front>
+</reference>

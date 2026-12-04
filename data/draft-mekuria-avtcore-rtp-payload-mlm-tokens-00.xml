@@ -1,0 +1,26 @@
+<reference anchor="I-D.mekuria-avtcore-rtp-payload-mlm-tokens" target="https://datatracker.ietf.org/doc/html/draft-mekuria-avtcore-rtp-payload-mlm-tokens-00">
+  <front>
+    <title>RTP Payload Format for Token Streams of Multimodal AI: Discrete Tokens and Continuous Embeddings</title>
+    <seriesInfo name="Internet-Draft" value="draft-mekuria-avtcore-rtp-payload-mlm-tokens-00"/>
+    <author initials="R." surname="Mekuria" fullname="Rufail Negatu Mekuria">
+      <organization>Huawei Technologies Co., Ltd.</organization>
+    </author>
+    <date day="04" month="December" year="2026"/>
+    <abstract>
+      <t>This document specifies an RTP payload format for AI data streams
+   exchanged by distributed multi-modal AI pipelines.  It covers two
+   representations: discrete tokens (codebook indices) and continuous
+   embeddings such as the output of a vision encoder in a split vision-
+   language model.  It reuses the shared AI Data Unit header defined for
+   the RTP, Media over QUIC Transport (MOQT), and HTTP bindings, and
+   maps timing, sequencing, priority, and multiplexing onto native RTP
+   mechanisms.  It defines per-element position lists for selected
+   (pruned) token subsets, an end-of-group indication for sender-side
+   truncation, and element-aligned packetization that turns packet loss
+   into the loss of whole tokens.  It addresses the transport
+   requirements of the companion framework document and establishes the
+   registries for the Representation Type and Modality code points
+   shared with the other bindings.</t>
+    </abstract>
+  </front>
+</reference>

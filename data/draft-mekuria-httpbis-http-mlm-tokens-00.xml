@@ -1,0 +1,22 @@
+<reference anchor="I-D.mekuria-httpbis-http-mlm-tokens" target="https://datatracker.ietf.org/doc/html/draft-mekuria-httpbis-http-mlm-tokens-00">
+  <front>
+    <title>Media Type for Token Streams of Multimodal AI and Its Use with HTTP</title>
+    <seriesInfo name="Internet-Draft" value="draft-mekuria-httpbis-http-mlm-tokens-00"/>
+    <author initials="R." surname="Mekuria" fullname="Rufail Negatu Mekuria">
+      <organization>Huawei Technologies Co., Ltd.</organization>
+    </author>
+    <date day="04" month="December" year="2026"/>
+    <abstract>
+      <t>Distributed multimodal AI applications exchange the tokens that AI
+   models consume and produce: discrete tokens and continuous
+   embeddings, such as the output of a vision encoder.  Today these are
+   commonly carried over HTTP as text or JSON, which adds tens to
+   hundreds of bytes per token.  This document specifies how such token
+   streams are carried in HTTP message bodies in a compact binary form,
+   using a media type whose parameters describe the stream.  It
+   describes the intended use cases, explains where HTTP fits, and
+   defines the body format, its framing, and its use with HTTP/1.1,
+   HTTP/2, and HTTP/3.  No HTTP extension is needed.</t>
+    </abstract>
+  </front>
+</reference>

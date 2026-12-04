@@ -1,0 +1,23 @@
+<reference anchor="I-D.mekuria-multimodal-ai-token-transport" target="https://datatracker.ietf.org/doc/html/draft-mekuria-multimodal-ai-token-transport-00">
+  <front>
+    <title>Transport of Tokens for Distributed Multimodal AI: Discrete Tokens and Continuous Embeddings</title>
+    <seriesInfo name="Internet-Draft" value="draft-mekuria-multimodal-ai-token-transport-00"/>
+    <author initials="R." surname="Mekuria" fullname="Rufail Negatu Mekuria">
+      <organization>Huawei Technologies Co., Ltd.</organization>
+    </author>
+    <date day="04" month="December" year="2026"/>
+    <abstract>
+      <t>Distributed multimodal AI pipelines increasingly send the tokens that
+   models consume across networks, commonly in two forms: discrete
+   tokens (codebook indices) and continuous embeddings (one vector per
+   token, such as vision-encoder output).  Today these are carried as
+   text or JSON over HTTP, which adds large per-token overhead, offers
+   limited real-time support, and limits visibility to the network.
+   This document describes the problem, argues for a standardized
+   transport container that leaves models and codebooks opaque,
+   summarizes measured traffic characteristics, and states the transport
+   requirements addressed by companion specifications for carriage over
+   HTTP, Media over QUIC Transport (MOQT), and RTP.</t>
+    </abstract>
+  </front>
+</reference>

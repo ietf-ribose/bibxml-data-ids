@@ -1,0 +1,21 @@
+<reference anchor="I-D.mcgraw-httpapi-agent-budget" target="https://datatracker.ietf.org/doc/html/draft-mcgraw-httpapi-agent-budget-06">
+  <front>
+    <title>The Delegation HTTP Authentication Scheme for Request-Bound Authority</title>
+    <seriesInfo name="Internet-Draft" value="draft-mcgraw-httpapi-agent-budget-06"/>
+    <author initials="J. P." surname="McGraw," fullname="John Paul McGraw, Jr.">
+      <organization>TaskHawk Systems LLC</organization>
+    </author>
+    <date day="04" month="December" year="2026"/>
+    <abstract>
+      <t>This document defines Delegation, an HTTP authentication scheme that
+   allows a client to present proof of authority to act on behalf of a
+   principal.  The client can send the proof with the protected request
+   or submit it to a preflight endpoint and use the resulting credential
+   with the protected request.  The Budget profile defines limits on
+   spending and resource use.  It encodes claims in Concise Binary
+   Object Representation (CBOR) and uses CBOR Object Signing and
+   Encryption (COSE) with the Module-Lattice-Based Digital Signature
+   Algorithm (ML-DSA) to sign them.</t>
+    </abstract>
+  </front>
+</reference>

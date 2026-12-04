@@ -1,0 +1,42 @@
+<reference anchor="I-D.ssmith-said" target="https://datatracker.ietf.org/doc/html/draft-ssmith-said-04">
+  <front>
+    <title>Self-Addressing IDentifier (SAID)</title>
+    <seriesInfo name="Internet-Draft" value="draft-ssmith-said-04"/>
+    <author initials="S. M." surname="Smith" fullname="Samuel M. Smith">
+      <organization>ProSapien LLC</organization>
+    </author>
+    <author initials="N." surname="Smith" fullname="Ned Smith">
+      <organization>EntropyWorks LLC</organization>
+    </author>
+    <date day="03" month="December" year="2026"/>
+    <abstract>
+      <t>A SAID (Self-Addressing IDentifier) is a self-referential, content-
+   addressable identifier cryptographically bound to a deterministic
+   serialization that contains the identifier as a field.  Derivation
+   replaces that field with a same-length placeholder, computes a digest
+   over the resulting serialization, and encodes the digest as the SAID.
+   Verification repeats the process; a mutation causes verification to
+   fail, assuming the digest algorithm remains collision-resistant.
+   Embedding a preferred content address in the serialization reduces
+   ambiguity and supports interoperable, tamper-evident reasoning.
+
+   Given sufficient cryptographic strength and successful verification
+   under the same derivation and serialization profile, a signature,
+   digest, or other SAID that commits to a SAID also commits to the
+   serialization it identifies.  SAIDs therefore support compact
+   references to immutable data, including Verifiable Credentials,
+   Ricardian Contracts, schemas, and other authenticatable data
+   structures.
+
+   Reproducible derivation requires a deterministic wire-to-memory-to-
+   wire round trip.  Decoding must preserve every distinction that
+   affects serialization.  Re-encoding under the same profile must
+   reproduce the same bytes.  Ordered mappings, deterministic CBOR, and
+   ASN.1 DER are examples of ways to achieve this.
+
+   This document describes a native, self-referential CESR encoding and
+   related profiles for COSE/CBOR and JOSE/JSON.  The latter profiles
+   require additional rules to provide self-reference.</t>
+    </abstract>
+  </front>
+</reference>

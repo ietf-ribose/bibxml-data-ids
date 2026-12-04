@@ -1,0 +1,27 @@
+<reference anchor="I-D.mcgraw-httpapi-agent-budget" target="https://datatracker.ietf.org/doc/html/draft-mcgraw-httpapi-agent-budget-05">
+  <front>
+    <title>The Delegation HTTP Authentication Scheme for Request-Bound Authority</title>
+    <seriesInfo name="Internet-Draft" value="draft-mcgraw-httpapi-agent-budget-05"/>
+    <author initials="J. P." surname="McGraw," fullname="John Paul McGraw, Jr.">
+      <organization>TaskHawk Systems LLC</organization>
+    </author>
+    <date day="04" month="December" year="2026"/>
+    <abstract>
+      <t>This document defines the Delegation HTTP authentication scheme for
+   presenting verifiable, bounded authority from a principal before an
+   origin server performs protected processing.  It specifies challenges
+   using existing HTTP status codes and Problem Details, the Delegation-
+   Proof field, and request-bound proof carriage.  An initial Budget
+   profile uses a Budget-Attestation envelope encoded in Concise Binary
+   Object Representation (CBOR) and signed using CBOR Object Signing and
+   Encryption (COSE) to express limits on spending, metered service
+   consumption, or resource commitments.  The scheme is algorithm-agile.
+   Its initial proof profile uses the Module-Lattice-Based Digital
+   Signature Algorithm (ML-DSA) and requires support for a large-proof
+   preflight flow, separating proof transfer from protected processing
+   and application content.  The HTTP mechanism is separable from the
+   Budget profile.  This revision defines no payment semantics and
+   requires no new HTTP status code.</t>
+    </abstract>
+  </front>
+</reference>

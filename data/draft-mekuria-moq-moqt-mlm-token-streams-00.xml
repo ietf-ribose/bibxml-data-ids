@@ -1,0 +1,22 @@
+<reference anchor="I-D.mekuria-moq-moqt-mlm-token-streams" target="https://datatracker.ietf.org/doc/html/draft-mekuria-moq-moqt-mlm-token-streams-00">
+  <front>
+    <title>Media over QUIC Transport (MOQT) Mapping for Token Streams of Multimodal AI: Discrete Tokens and Continuous Embeddings</title>
+    <seriesInfo name="Internet-Draft" value="draft-mekuria-moq-moqt-mlm-token-streams-00"/>
+    <author initials="R." surname="Mekuria" fullname="Rufail Negatu Mekuria">
+      <organization>Huawei Technologies Co., Ltd.</organization>
+    </author>
+    <date day="04" month="December" year="2026"/>
+    <abstract>
+      <t>Distributed multimodal AI applications increasingly send the tokens
+   that AI models consume, rather than raw media, across the network.
+   For example, a device runs the vision encoder of a vision-language
+   model and sends the resulting tokens to a language model in the
+   cloud.  This document specifies how such token flows, discrete tokens
+   and continuous embeddings, are carried over Media over QUIC Transport
+   (MOQT).  It describes the intended use cases, explains why MOQT suits
+   them, and defines the mapping of token flows onto MOQT tracks,
+   groups, and objects, including priority, delivery mode, end-of-group
+   signaling, and default settings.</t>
+    </abstract>
+  </front>
+</reference>
