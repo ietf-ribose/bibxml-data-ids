@@ -1,0 +1,17 @@
+<reference anchor="I-D.rigopoulos-totp-implementation-guidance" target="https://datatracker.ietf.org/doc/html/draft-rigopoulos-totp-implementation-guidance-00">
+  <front>
+    <title>Update to the Time-Based One-Time Password Algorithm (TOTP): One-Time Use of an OTP</title>
+    <seriesInfo name="Internet-Draft" value="draft-rigopoulos-totp-implementation-guidance-00"/>
+    <author initials="E. A." surname="Rigopoulos" fullname="E. A. Rigopoulos"/>
+    <date day="05" month="December" year="2026"/>
+    <abstract>
+      <t>Section 5.2 of RFC 6238 requires that the verifier not accept the
+   second attempt of an OTP after a successful validation, and leaves
+   the method to the implementer.  This document updates and extends RFC
+   6238 with a stored last accepted time step and a single atomic check-
+   and-store step, so that each OTP is accepted at most once.  It adds
+   one recommendation on when an OTP is produced.  Nothing else changes.
+   Reference code and test results are included.</t>
+    </abstract>
+  </front>
+</reference>

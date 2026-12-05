@@ -1,0 +1,27 @@
+<reference anchor="I-D.kuzyaev-medialane" target="https://datatracker.ietf.org/doc/html/draft-kuzyaev-medialane-02">
+  <front>
+    <title>Media Lane Protocol (MLP) Version 1</title>
+    <seriesInfo name="Internet-Draft" value="draft-kuzyaev-medialane-02"/>
+    <author initials="V." surname="Kuzyaev" fullname="Vitaly Kuzyaev">
+      <organization>Independent</organization>
+    </author>
+    <date day="05" month="December" year="2026"/>
+    <abstract>
+      <t>The Media Lane Protocol (MLP) is an application-layer transport for
+   real-time interactive media over links that are slow, lossy, or both.
+   MLP carries three kinds of traffic -- control, media, and feedback --
+   and keeps them isolated.  A sender emits opaque, self-describing
+   media updates, paces them under a capacity it measures, and tracks
+   which updates each receiver has applied.  A receiver applies an
+   update atomically or not at all and acknowledges the window of
+   updates it holds.  MLP specifies a compact binary framing, a session
+   handshake, parking and resumption, an input path with deadline and
+   duplicate suppression, forward error correction, and a timeout
+   framework derived from the measured round-trip time.  It does not
+   define media encoding, session authentication, or a signaling
+   protocol; it runs inside an authenticated, confidential carrier such
+   as TLS, WebSocket, QUIC, or WebRTC data channels.  This document
+   defines version 1 of MLP.</t>
+    </abstract>
+  </front>
+</reference>

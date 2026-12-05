@@ -1,0 +1,51 @@
+<reference anchor="I-D.zhang-opsawg-mcp-aiops-gap" target="https://datatracker.ietf.org/doc/html/draft-zhang-opsawg-mcp-aiops-gap-01">
+  <front>
+    <title>MCP for AIOps: Problem Statement and Gap Analysis</title>
+    <seriesInfo name="Internet-Draft" value="draft-zhang-opsawg-mcp-aiops-gap-01"/>
+    <author initials="X." surname="Zhang" fullname="Xiaoqiu Zhang">
+      <organization>China Mobile</organization>
+    </author>
+    <author initials="G." surname="Zeng" fullname="Guanming Zeng">
+      <organization>Huawei</organization>
+    </author>
+    <author initials="" surname="Yue" fullname="Shengnan Yue">
+      <organization>China Mobile</organization>
+    </author>
+    <author initials="J." surname="Yan" fullname="Jinjie Yan">
+      <organization>ZTE Corporation</organization>
+    </author>
+    <author initials="F." surname="Yang" fullname="Feng Yang">
+      <organization>China Mobile</organization>
+    </author>
+    <author initials="C." surname="Lin" fullname="Changwang Lin">
+      <organization>New H3C Technologies Co., Ltd.</organization>
+    </author>
+    <author initials="L." surname="&#x674E;&#x6C5F;&#x6D9B;" fullname="&#x674E;&#x6C5F;&#x6D9B;">
+      <organization>Unitechs</organization>
+    </author>
+    <date day="05" month="December" year="2026"/>
+    <abstract>
+      <t>AI agents are entering network operations both as consumers of
+   operational data and as actors on device configuration.  The existing
+   management plane -- NETCONF/YANG, RESTCONF, gNMI, SNMP, and vendor
+   CLI -- was designed for deterministic, script-driven, controller-
+   centric automation, and thus provides no agent-native interface:
+   capabilities are not machine-discoverable, semantics are not self-
+   described, change awareness depends on polling, and neither
+   authorization nor audit is expressed in terms of the actions an agent
+   performs.
+
+   This document states the problems that arise when such agents are
+   hosted on the current management plane, and identifies the resulting
+   gaps with respect to the Model Context Protocol (MCP) as a natively
+   modeled management interface for AI-native network operations.  The
+   gaps are organized along four dimensions: protocol mechanisms,
+   information model, capability discovery and interoperation, and
+   security and observability.  The scope is limited to diagnostic and
+   inspection workflows; deterministic functions such as atomic
+   configuration and protection switching remain with existing protocol
+   stacks.  This document does not propose solutions or protocol
+   extensions.</t>
+    </abstract>
+  </front>
+</reference>
