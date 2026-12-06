@@ -1,0 +1,26 @@
+<reference anchor="I-D.independent-email-stepup-auth" target="https://datatracker.ietf.org/doc/html/draft-independent-email-stepup-auth-00">
+  <front>
+    <title>Authenticated Message Step-Up Protection (AMSP)</title>
+    <seriesInfo name="Internet-Draft" value="draft-independent-email-stepup-auth-00"/>
+    <author initials="I." surname="Contributor" fullname="Independent Contributor">
+      <organization>Independent</organization>
+    </author>
+    <date day="06" month="December" year="2026"/>
+    <abstract>
+      <t>This document specifies Authenticated Message Step-Up Protection
+   (AMSP), a lightweight, backward-compatible mechanism that enables
+   email senders to mark high-value messages (such as one-time
+   passcodes, account recovery links, and critical security alerts) as
+   requiring strictly local step-up authentication prior to decryption
+   and display.  AMSP mitigates the exploitation of stolen authenticated
+   sessions and unauthorized local access by enforcing server-side
+   quarantine, blind notifications, deletion locks, and device-bound
+   cryptographic re-authentication via Passkeys (WebAuthn), falling back
+   to inherited account Multi-Factor Authentication (MFA)—or legacy
+   account credentials such as an account PIN or password re-entry when
+   MFA is not configured.  Access is granted exclusively on the
+   verifying device via a non-renewable, device-bound ephemeral bearer
+   cookie paired with a Web Crypto proof-of-possession header.</t>
+    </abstract>
+  </front>
+</reference>

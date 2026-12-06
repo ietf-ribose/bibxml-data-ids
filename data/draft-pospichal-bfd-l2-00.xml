@@ -1,0 +1,23 @@
+<reference anchor="I-D.pospichal-bfd-l2" target="https://datatracker.ietf.org/doc/html/draft-pospichal-bfd-l2-00">
+  <front>
+    <title>Bidirectional Forwarding Detection (BFD) Directly over Ethernet with Unicast Addressing</title>
+    <seriesInfo name="Internet-Draft" value="draft-pospichal-bfd-l2-00"/>
+    <author initials="Z." surname="Posp&#xED;chal" fullname="Zbyn&#x11B;k Posp&#xED;chal">
+      <organization>Quantcom, a.s.</organization>
+    </author>
+    <date day="06" month="December" year="2026"/>
+    <abstract>
+      <t>This document specifies how to carry BFD Control packets directly in
+   Ethernet frames, with no IP and no UDP header, between two systems
+   that share a layer 2 segment.  The frames are addressed to the
+   unicast MAC address of the peer, which is configured, so that no
+   group MAC address is needed and no layer 3 addressing has to exist on
+   the interface.  Authentication is as optional as it is in single-hop
+   BFD over IP.  The document describes the encapsulation, session
+   demultiplexing, the use of authentication and the behaviour towards
+   frames from unknown sources, and it records the existing vendor
+   implementations of BFD over Ethernet that this specification tries to
+   stay compatible with.</t>
+    </abstract>
+  </front>
+</reference>

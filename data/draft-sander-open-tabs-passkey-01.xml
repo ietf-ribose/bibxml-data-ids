@@ -1,0 +1,29 @@
+<reference anchor="I-D.sander-open-tabs-passkey" target="https://datatracker.ietf.org/doc/html/draft-sander-open-tabs-passkey-01">
+  <front>
+    <title>Open Tabs Passkey Authorization</title>
+    <seriesInfo name="Internet-Draft" value="draft-sander-open-tabs-passkey-01"/>
+    <author initials="N." surname="Sander" fullname="Nicholas Sander">
+      <organization>Independent</organization>
+    </author>
+    <date day="06" month="December" year="2026"/>
+    <abstract>
+      <t>A buyer can use a passkey to give a purchasing agent a bounded
+   mandate.  A seller checking that mandate needs to know who approved
+   it, which account will enforce it, and whether it was still valid
+   when the buyer committed to the order.  This document specifies OT-
+   PASSKEY-2, an optional, portable WebAuthn authorization profile for
+   Open Tabs.  It binds a P-256 approval to the exact command,
+   deployment, authority revision, nonce and expiry.  The agent signs
+   subsequent purchases with its own Ed25519 key.  A seller can verify
+   the original approval after the buyer replaces that agent.
+
+   A settlement system can instead enforce the buyer's authority through
+   its own account and wallet instructions.  This document distinguishes
+   evidence from that path from a portable passkey assertion.  The
+   approved commercial agreement fixes how a particular amount becomes
+   payable, who backs it and who owes it.  A spending ceiling is
+   permission to incur an expense under those conditions; it is not an
+   approved invoice.</t>
+    </abstract>
+  </front>
+</reference>

@@ -1,0 +1,19 @@
+<reference anchor="I-D.shkret-masque-bound-udp-motivation" target="https://datatracker.ietf.org/doc/html/draft-shkret-masque-bound-udp-motivation-00">
+  <front>
+    <title>Multi-Target UDP Proxying for Proxies and Tunnels: Motivation and Measurements</title>
+    <seriesInfo name="Internet-Draft" value="draft-shkret-masque-bound-udp-motivation-00"/>
+    <author initials="I." surname="Shkret" fullname="Igor Shkret">
+      <organization>ShardX</organization>
+    </author>
+    <date day="06" month="December" year="2026"/>
+    <abstract>
+      <t>This document explains why proxies and tunnels need multi-target UDP
+   proxying in HTTP, and why neither CONNECT-UDP (RFC 9298), which
+   serves one target per request, nor SOCKS5 UDP ASSOCIATE serves them
+   well.  It describes how the extensions to bound UDP proxying in a
+   companion document came about, compares the approaches, and reports
+   measurements of all of them under emulated delay and loss, for a
+   single proxy and for a chain of two proxies.</t>
+    </abstract>
+  </front>
+</reference>
