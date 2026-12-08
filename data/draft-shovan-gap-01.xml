@@ -1,0 +1,30 @@
+<reference anchor="I-D.shovan-gap" target="https://datatracker.ietf.org/doc/html/draft-shovan-gap-01">
+  <front>
+    <title>Governed Action Protocol (GAP)</title>
+    <seriesInfo name="Internet-Draft" value="draft-shovan-gap-01"/>
+    <author initials="J." surname="Shovan" fullname="Joshua Shovan">
+      <organization>SynOI Inc</organization>
+    </author>
+    <date day="07" month="December" year="2026"/>
+    <abstract>
+      <t>The Governed Action Protocol (GAP) is an open, transport-agnostic
+   protocol for authorizing and recording the actions that AI agents
+   take through tool calls.  GAP defines a four-phase lifecycle
+   (Declare, Grant, Invoke, Receipt).  Every gate decision, including a
+   denial or a hold, produces a content-addressed, immutable receipt.  A
+   receipt binds the tool, a digest of the arguments, the grant, the
+   acting agent, and the person (the principal) on whose behalf the
+   agent acted.
+
+   GAP receipts are two-sided.  The principal can obtain and keep an
+   independent copy of each receipt for the retention period,
+   acknowledge or dispute it, and verify it without trusting the
+   operator of the gateway that issued it.
+
+   This document specifies the object model, canonicalization based on
+   RFC 8785, signatures, identity binding, grant evaluation, receipt
+   delivery to principals, revocation, an HTTP API surface, and
+   conformance tiers for GAP version 1.1.</t>
+    </abstract>
+  </front>
+</reference>

@@ -1,0 +1,29 @@
+<reference anchor="I-D.rfcxml-rfc-swl-103k" target="https://datatracker.ietf.org/doc/html/draft-rfcxml-rfc-swl-103k-07">
+  <front>
+    <title>SWL103K Protocol</title>
+    <seriesInfo name="Internet-Draft" value="draft-rfcxml-rfc-swl-103k-07"/>
+    <author initials="C." surname="Group" fullname="Chazah Group">
+      <organization>ChazahGroup</organization>
+    </author>
+    <date day="07" month="December" year="2026"/>
+    <abstract>
+      <t>This document specifies SWL103K, a link-scoped Layer 2 compression
+   and decompression mechanism.  SWL103K applies stateful compression to
+   complete payloads using shared context between communicating peers.
+   It defines a fixed 26-octet wire header with an explicitly reserved
+   extension area, an algorithm code point registry, a template cache
+   with 256 slots, and a negotiated analyzer that selects a compression
+   mode per frame.  It does not attempt to compress high-entropy
+   ciphertext: when Layer 4 or above payloads are encrypted, SWL103K
+   reduces transport overhead through shared dictionaries and context,
+   header and metadata compression, delta encoding, and frame
+   aggregation, leaving the ciphertext unchanged.  For traffic that
+   matches its stated assumptions, SWL103K can substantially reduce
+   transmitted octets and may reach compression ratios on the order of
+   103:1 for batches of selected telemetry and control messages; a
+   single frame cannot reach that ratio.  SWL103K is intended for
+   scoped, operator-managed deployments on a single link, not for global
+   Internet deployment.</t>
+    </abstract>
+  </front>
+</reference>

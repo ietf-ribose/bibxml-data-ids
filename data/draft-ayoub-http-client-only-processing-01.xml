@@ -1,0 +1,31 @@
+<reference anchor="I-D.ayoub-http-client-only-processing" target="https://datatracker.ietf.org/doc/html/draft-ayoub-http-client-only-processing-01">
+  <front>
+    <title>The Client-Only-Processing HTTP Response Header Field for Auditable Client-Side Web Applications</title>
+    <seriesInfo name="Internet-Draft" value="draft-ayoub-http-client-only-processing-01"/>
+    <author initials="I." surname="Ayoub" fullname="Islam Ayoub">
+      <organization>Utilvo</organization>
+    </author>
+    <date day="07" month="December" year="2026"/>
+    <abstract>
+      <t>Modern web applications increasingly execute document, media,
+   cryptographic, and computational workloads inside the user agent
+   using WebAssembly, Web Workers, and WebGPU without transmitting user-
+   supplied files to remote servers.  However, HTTP currently lacks a
+   machine-readable response header allowing an origin to publish an
+   auditable declaration of client-only payload handling that automated
+   verifiers and browser extensions can cross-check against accompanying
+   transport and Content Security Policy (CSP) constraints.
+
+   This individual Internet-Draft specifies the proposed Client-Only-
+   Processing HTTP response header field—encoded using the RFC 9651
+   Structured Field Dictionary syntax—together with an optional /.well-
+   known/client-only-processing.json artifact manifest and deterministic
+   verification rules.  Crucially, RFC 9651 defines only the wire
+   syntax, and the presence of the header alone is an unverified self-
+   declaration that does not constitute proof of non-upload; it becomes
+   meaningful only when independently audited against CSP directives,
+   caching consistency, runtime egress channels, and cryptographic
+   artifact digests.</t>
+    </abstract>
+  </front>
+</reference>

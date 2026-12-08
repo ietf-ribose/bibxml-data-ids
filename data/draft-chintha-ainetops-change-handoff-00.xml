@@ -1,0 +1,30 @@
+<reference anchor="I-D.chintha-ainetops-change-handoff" target="https://datatracker.ietf.org/doc/html/draft-chintha-ainetops-change-handoff-00">
+  <front>
+    <title>An Agent-Proposed Network Change, Worked End to End: Gap Analysis and the AINETOPS/ICON Boundary for Reversal</title>
+    <seriesInfo name="Internet-Draft" value="draft-chintha-ainetops-change-handoff-00"/>
+    <author initials="V. R." surname="chintha" fullname="venkata ramanaiah chintha">
+      <organization>Independent</organization>
+    </author>
+    <date day="07" month="December" year="2026"/>
+    <abstract>
+      <t>This document traces one network change through its whole life: a
+   latency problem on a VPN service is detected, an agent proposes two
+   changes on the same VPN in one maintenance window (a traffic move and
+   a queue policy change), an operator approves them, a different agent
+   applies them, the outcome is verified, and, in variants of the
+   example, one or both changes are reversed.  For each step it states
+   what has to happen, what existing IETF work already provides
+   (NETCONF, NACM, NMDA, YANG-Push, alarm and service assurance models,
+   OAuth, the AGENTPROTO requirements, the AUDIT architecture and the
+   NMOP models), what is actually missing, and which effort owns the
+   missing piece.  Each gap is also checked against the closest work
+   outside the IETF, in 3GPP SA5 and ETSI ZSM, and narrowed where that
+   work already covers part of it.  Reversal of a change that has
+   already been committed is used as the test case for the boundary
+   between task-level supervision and intervention (AINETOPS) and agent-
+   level intervention and control (ICON).  The document proposes
+   boundary text for that case, and states for each gap whether it needs
+   any change to MCP or A2A.  It defines no protocol and no data model.</t>
+    </abstract>
+  </front>
+</reference>

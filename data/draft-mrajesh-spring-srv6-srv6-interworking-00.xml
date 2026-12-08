@@ -1,0 +1,24 @@
+<reference anchor="I-D.mrajesh-spring-srv6-srv6-interworking" target="https://datatracker.ietf.org/doc/html/draft-mrajesh-spring-srv6-srv6-interworking-00">
+  <front>
+    <title>SRv6 Service Interworking between SRv6 Domains</title>
+    <seriesInfo name="Internet-Draft" value="draft-mrajesh-spring-srv6-srv6-interworking-00"/>
+    <author initials="R." surname="Manur" fullname="Rajesh Manur">
+      <organization>HPE</organization>
+    </author>
+    <author initials="S." surname="Hegde" fullname="Shraddha Hegde">
+      <organization>HPE</organization>
+    </author>
+    <date day="06" month="December" year="2026"/>
+    <abstract>
+      <t>This document describes service interworking between two Segment
+   Routing over IPv6 (SRv6) domains.  It describes a gateway model that
+   uses a local service lookup and an Option B-style translation model
+   that maps an incoming service SID to outgoing SRv6 forwarding state.
+   For translation, it defines two endpoint behaviors, End.DXE4 and
+   End.DXE6, for IPv4 and IPv6 Layer 3 VPN or Ethernet VPN (EVPN)
+   services, respectively.  These behaviors decapsulate an incoming
+   SRv6 packet and encapsulate its IP payload in a new IPv6 header for
+   forwarding into another SRv6 domain.</t>
+    </abstract>
+  </front>
+</reference>

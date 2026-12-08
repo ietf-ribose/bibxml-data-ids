@@ -1,0 +1,24 @@
+<reference anchor="I-D.aligned-httpsi" target="https://datatracker.ietf.org/doc/html/draft-aligned-httpsi-00">
+  <front>
+    <title>The httpsi URI Scheme and Protocol: HTTPS with Integrity for Automated Agents</title>
+    <seriesInfo name="Internet-Draft" value="draft-aligned-httpsi-00"/>
+    <author initials="J." surname="Plows" fullname="Jordan Plows">
+      <organization>Aligned</organization>
+    </author>
+    <date day="06" month="December" year="2026"/>
+    <abstract>
+      <t>This document defines httpsi, an HTTPS profile for automated agents,
+   including AI systems.  It protects in both directions.  Origins can
+   authenticate the agents that contact them, attribute them to an
+   operator, check the agent's declared intent, and apply policy.
+   Agents can authenticate the instructions and content an origin
+   serves, and can keep site-attested instructions apart from untrusted
+   page data, which reduces prompt injection. httpsi is built from HTTP
+   Message Signatures, the Web Bot Auth profile, Digest Fields, and a
+   signed manifest at a well-known URI.  The document also defines the
+   "httpsi" URI scheme.  An httpsi URI identifies the same resource as
+   the corresponding https URI and tells the client to apply httpsi
+   verification.  Clients that do not support httpsi fall back to https.</t>
+    </abstract>
+  </front>
+</reference>
