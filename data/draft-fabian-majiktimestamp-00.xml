@@ -1,0 +1,28 @@
+<reference anchor="I-D.fabian-majiktimestamp" target="https://datatracker.ietf.org/doc/html/draft-fabian-majiktimestamp-00">
+  <front>
+    <title>MajikTimestamp: A Signed Timestamp Attestation Format</title>
+    <seriesInfo name="Internet-Draft" value="draft-fabian-majiktimestamp-00"/>
+    <author initials="J. E. D. S." surname="Fabian" fullname="Josef Elijah Delos Santos Fabian">
+      <organization>Majikah Solutions OPC</organization>
+    </author>
+    <date day="08" month="December" year="2026"/>
+    <abstract>
+      <t>This document specifies MajikTimestamp, a versioned signed timestamp
+   attestation format.  A MajikTimestamp record binds a digest
+   descriptor, a timestamp assertion, a timestamp-authority identity,
+   and a timestamp-authority-generated nonce into a domain-separated
+   payload signed using the Majik Signature format.  This document
+   defines the V1 and V2 logical record models, canonical signed-payload
+   construction, issuance and verification behavior, and the distinction
+   between cryptographic validity, external authority trust, and time
+   accuracy.
+
+   MajikTimestamp is not the Internet X.509 Public Key Infrastructure
+   Time-Stamp Protocol (TSP) defined by RFC 3161 and does not define a
+   CMS TimeStampToken.  A valid MajikTimestamp signature shows that the
+   identified signing key signed the encoded timestamp assertion; it
+   does not independently prove that the assertion accurately represents
+   UTC.  This document has no IANA actions.</t>
+    </abstract>
+  </front>
+</reference>

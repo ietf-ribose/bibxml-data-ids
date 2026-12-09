@@ -1,0 +1,35 @@
+<reference anchor="I-D.liu-dawn-verifiable-local-discovery" target="https://datatracker.ietf.org/doc/html/draft-liu-dawn-verifiable-local-discovery-00">
+  <front>
+    <title>Verifiable Discovery of Local AI Agents</title>
+    <seriesInfo name="Internet-Draft" value="draft-liu-dawn-verifiable-local-discovery-00"/>
+    <author initials="X." surname="Liu" fullname="Xiang Liu">
+      <organization>Pengcheng Laboratory</organization>
+    </author>
+    <author initials="Y." surname="Zhang" fullname="Yu Zhang">
+      <organization>Pengcheng Laboratory</organization>
+    </author>
+    <author initials="M." surname="Chen" fullname="Meiling Chen">
+      <organization>China Mobile</organization>
+    </author>
+    <date day="08" month="December" year="2026"/>
+    <abstract>
+      <t>Discovering AI agents with names requires exchanging minimum public
+   discovery information with integrity protection.  However, local
+   agent advertisements sent via DNS-Based Service Discovery (DNS-SD)
+   over Multicast DNS (mDNS), or relayed through Discovery Proxies and
+   the Service Registration Protocol (SRP), do not provide end-to-end
+   authorization binding from the operator's domain to discovering
+   clients for advertised metadata and endpoints.
+
+   This document defines the "anchor" discovery parameter and an
+   application-layer client verification procedure for operator-managed
+   local AI agents.  A local agent advertises an "anchor" domain name
+   pointing to its authoritative, DNSSEC-signed Service Binding (SVCB)
+   records.  A client verifies the advertised discovery parameters
+   against those signed records and authenticates the local endpoint as
+   the anchor name using DANE or certificate validation, requiring no
+   wire-format changes to mDNS, DNS-SD, DNSSEC, DANE, TLS, or agent
+   protocols.</t>
+    </abstract>
+  </front>
+</reference>

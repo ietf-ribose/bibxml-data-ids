@@ -1,0 +1,23 @@
+<reference anchor="I-D.bajaj-jmap-imap-identity" target="https://datatracker.ietf.org/doc/html/draft-bajaj-jmap-imap-identity-00">
+  <front>
+    <title>Operational Identity and Recovery for JMAP Mail over IMAP Stores</title>
+    <seriesInfo name="Internet-Draft" value="draft-bajaj-jmap-imap-identity-00"/>
+    <author initials="G." surname="Bajaj" fullname="Gary Bajaj">
+      <organization>Independent</organization>
+    </author>
+    <date day="08" month="December" year="2026"/>
+    <abstract>
+      <t>A JSON Meta Application Protocol (JMAP) Mail gateway can expose an
+   Internet Message Access Protocol (IMAP) account whose mailboxes use
+   different storage formats.  The gateway must keep a JMAP Email
+   identity stable across a proven mailbox move while distinguishing
+   independently mutable copies that may share an IMAP content
+   identifier.  This document defines an interoperability profile for
+   occurrence lineage, UIDVALIDITY checks, uncertain upstream writes,
+   and recovery.  It specifies fail-closed behavior when an external
+   move or write effect cannot be established.  The profile adds no JMAP
+   or IMAP wire field and does not relax the identity requirements of
+   RFC 8621.</t>
+    </abstract>
+  </front>
+</reference>

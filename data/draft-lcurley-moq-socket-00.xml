@@ -1,0 +1,21 @@
+<reference anchor="I-D.lcurley-moq-socket" target="https://datatracker.ietf.org/doc/html/draft-lcurley-moq-socket-00">
+  <front>
+    <title>Client/Server Sockets over MoQ</title>
+    <seriesInfo name="Internet-Draft" value="draft-lcurley-moq-socket-00"/>
+    <author initials="L." surname="Curley" fullname="Luke Curley"/>
+    <date day="08" month="December" year="2026"/>
+    <abstract>
+      <t>This document describes how to build point-to-point client/server
+   sockets over MoQ Transport [moqt] and moq-lite [moql] without any
+   wire extensions.  Endpoints advertise hidden role namespaces (.server
+   and .client) and establish bidirectional sessions as pairs of
+   unlisted tracks through a mutual subscription handshake.  Because
+   every session uses ordinary tracks, it traverses unmodified relays
+   and CDNs, reuses namespace-prefix authorization, and supports
+   arbitrary framing per direction.  This document specifies the
+   rendezvous and replay-protection convention, then a reliable byte
+   stream (TCP) mapping and the flow-control and relay-caching
+   considerations it raises.</t>
+    </abstract>
+  </front>
+</reference>

@@ -1,0 +1,25 @@
+<reference anchor="I-D.ietf-idr-otc-rs-verification" target="https://datatracker.ietf.org/doc/html/draft-ietf-idr-otc-rs-verification-02">
+  <front>
+    <title>Route Leak Detection by RS-Client Using the Only to Customer (OTC) Attribute</title>
+    <seriesInfo name="Internet-Draft" value="draft-ietf-idr-otc-rs-verification-02"/>
+    <author initials="B." surname="Herdes" fullname="Bryton Herdes">
+      <organization>Cloudflare, Inc.</organization>
+    </author>
+    <author initials="A." surname="Azimov" fullname="Alexander Azimov">
+      <organization>Yandex</organization>
+    </author>
+    <author initials="A." surname="Chariton" fullname="Antonis Chariton">
+      <organization>Cisco</organization>
+    </author>
+    <date day="08" month="December" year="2026"/>
+    <abstract>
+      <t>RFC 9234 can be used for both prevention and detection of route leaks
+   by enforcing appropriate BGP Role configuration.  However, RFC 9234
+   does not specify any route leak check for routes received from Route
+   Servers (RS), causing leak detection and mitigation to be dependent
+   on whether the RS implements BGP Roles.  This document updates RFC
+   9234 and defines a new check for RS-Clients.  This new check improves
+   RFC 9234 partial deployment scenarios.</t>
+    </abstract>
+  </front>
+</reference>

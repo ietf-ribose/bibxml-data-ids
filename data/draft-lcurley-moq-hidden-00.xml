@@ -1,0 +1,17 @@
+<reference anchor="I-D.lcurley-moq-hidden" target="https://datatracker.ietf.org/doc/html/draft-lcurley-moq-hidden-00">
+  <front>
+    <title>MoQ Hidden Extension</title>
+    <seriesInfo name="Internet-Draft" value="draft-lcurley-moq-hidden-00"/>
+    <author initials="L." surname="Curley" fullname="Luke Curley"/>
+    <date day="08" month="December" year="2026"/>
+    <abstract>
+      <t>This document defines an extension for MoQ Transport [moqt] that
+   hides namespaces from discovery.  For peers that negotiate this
+   extension, a namespace with a field starting with . below the prefix
+   a subscriber asked for is omitted from advertisements unless its
+   SUBSCRIBE_NAMESPACE opts in.  A platform can then publish internal
+   namespaces, such as statistics, without them appearing in
+   applications that enumerate everything under a root.</t>
+    </abstract>
+  </front>
+</reference>

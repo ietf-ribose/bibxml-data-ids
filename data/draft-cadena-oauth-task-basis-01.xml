@@ -1,0 +1,30 @@
+<reference anchor="I-D.cadena-oauth-task-basis" target="https://datatracker.ietf.org/doc/html/draft-cadena-oauth-task-basis-01">
+  <front>
+    <title>The task_basis Claim: Recording the Basis on Which a Task Was Created</title>
+    <seriesInfo name="Internet-Draft" value="draft-cadena-oauth-task-basis-01"/>
+    <author initials="J." surname="Cadena" fullname="Jairo Cadena">
+      <organization>Cadena Core Group</organization>
+    </author>
+    <date day="07" month="December" year="2026"/>
+    <abstract>
+      <t>OAuth tokens can say who a task is for and which software is acting.
+   No registered claim says how the task came to be created: whether a
+   person took part, a preconfigured trigger fired, or the requesting
+   software started it itself.  Resource servers and auditors need that
+   fact to apply different scrutiny to requests that are otherwise
+   identical.
+
+   This document defines the "task_basis" JSON Web Token (JWT) claim.
+   The claim records the basis on which the issuer created a task.  It
+   has three values: "human", "schedule", and "agent".  The issuer
+   asserts the value from what it observed or verified when the task was
+   created, and never from a client's or agent's own statement of how
+   its task began.  The value is bound to a task identifier, the "txn"
+   claim, so that a continuation of the same task carries the same value
+   across refresh and OAuth 2.0 Token Exchange, and new work gets a
+   value of its own.  This document also says how resource servers treat
+   a missing value, and requires that the value only ever restrict what
+   a token allows.</t>
+    </abstract>
+  </front>
+</reference>

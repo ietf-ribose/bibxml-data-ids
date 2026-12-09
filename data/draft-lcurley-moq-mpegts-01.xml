@@ -1,0 +1,19 @@
+<reference anchor="I-D.lcurley-moq-mpegts" target="https://datatracker.ietf.org/doc/html/draft-lcurley-moq-mpegts-01">
+  <front>
+    <title>MoQ MPEG-TS Catalog Extension</title>
+    <seriesInfo name="Internet-Draft" value="draft-lcurley-moq-mpegts-01"/>
+    <author initials="L." surname="Curley" fullname="Luke Curley"/>
+    <date day="08" month="December" year="2026"/>
+    <abstract>
+      <t>This document defines the mpegts catalog section, which records what
+   demultiplexing an MPEG-2 Transport Stream [mpeg2] into a MoQ
+   broadcast would otherwise lose: each track's PID and PMT descriptors,
+   program identity, service information tables, and carriage records
+   for undecoded elementary streams.  It sits as a root member of either
+   a hang [hang] or MSF [msf] catalog so players ignoring it still play
+   media while consumers reading it can rebuild the source multiplex.
+   The same section can name a passthrough track carrying the multiplex
+   whole.  MSF catalogs list it as MSFTS [msfts].</t>
+    </abstract>
+  </front>
+</reference>
