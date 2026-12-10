@@ -1,0 +1,34 @@
+<reference anchor="I-D.liu-lamps-cert-dependency-recovery" target="https://datatracker.ietf.org/doc/html/draft-liu-lamps-cert-dependency-recovery-00">
+  <front>
+    <title>Certificate Enrollment Dependencies, Coordinated Revocation, and Recovery in Post-Quantum PKIs</title>
+    <seriesInfo name="Internet-Draft" value="draft-liu-lamps-cert-dependency-recovery-00"/>
+    <author initials="P." surname="Liu" fullname="Penghui Liu">
+      <organization>Pengcheng Laboratory</organization>
+    </author>
+    <author initials="R." surname="Yang" fullname="Rongwei Yang">
+      <organization>Pengcheng Laboratory</organization>
+    </author>
+    <author initials="Y." surname="Zhang" fullname="Yu Zhang">
+      <organization>Pengcheng Laboratory</organization>
+    </author>
+    <date day="08" month="December" year="2026"/>
+    <abstract>
+      <t>Post-quantum migration can introduce separate signature and key-
+   establishment certificates, parallel traditional and post-quantum
+   credentials, and additional certificate discovery and certification
+   path choices.  When issuance of one certificate relies on another
+   credential, compromise of that credential can require coordinated
+   action beyond ordinary path validation.  This document provides
+   operational guidance for recording enrollment dependencies,
+   evaluating events, coordinating revocation, and restoring authorized
+   certificate use.  It also describes resource budgets and failure
+   handling for the dependency lookup, certificate discovery, status
+   processing, and path construction needed by those operations.  The
+   guidance distinguishes authorization dependencies from issuer
+   relationships and discovery links, and distinguishes incomplete
+   processing from an invalid certificate or a completed revocation
+   operation.  It uses existing PKIX and enrollment mechanisms and
+   defines no new wire format.</t>
+    </abstract>
+  </front>
+</reference>

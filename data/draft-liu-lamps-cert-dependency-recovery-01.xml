@@ -1,0 +1,30 @@
+<reference anchor="I-D.liu-lamps-cert-dependency-recovery" target="https://datatracker.ietf.org/doc/html/draft-liu-lamps-cert-dependency-recovery-01">
+  <front>
+    <title>An X.509 Extension for RFC 9883 Key-Establishment Certificate Dependencies</title>
+    <seriesInfo name="Internet-Draft" value="draft-liu-lamps-cert-dependency-recovery-01"/>
+    <author initials="P." surname="Liu" fullname="Penghui Liu">
+      <organization>Pengcheng Laboratory</organization>
+    </author>
+    <author initials="R." surname="Yang" fullname="Rongwei Yang">
+      <organization>Pengcheng Laboratory</organization>
+    </author>
+    <author initials="Y." surname="Zhang" fullname="Yu Zhang">
+      <organization>Pengcheng Laboratory</organization>
+    </author>
+    <date day="09" month="December" year="2026"/>
+    <abstract>
+      <t>RFC 9883 defines a signed statement that can be used instead of
+   technical proof of possession when enrolling a key-establishment
+   certificate.  It recommends that a CA revoking a compromised
+   statement-signing certificate also revoke the key-establishment
+   certificates obtained with statements signed by that certificate.
+   The issued key-establishment certificate does not itself carry the
+   statement-signing certificate reference.  This document defines a
+   non-critical X.509 certificate extension that records that reference,
+   allowing an issuer or other party that has the certificate to
+   identify the enrollment dependency.  The extension does not change
+   certification path validation, certificate status processing, or the
+   authority to revoke a certificate.</t>
+    </abstract>
+  </front>
+</reference>

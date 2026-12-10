@@ -1,0 +1,37 @@
+<reference anchor="I-D.guo-sidrops-rpa-profile" target="https://datatracker.ietf.org/doc/html/draft-guo-sidrops-rpa-profile-03">
+  <front>
+    <title>A Profile for Route Path Authorizations (RPAs)</title>
+    <seriesInfo name="Internet-Draft" value="draft-guo-sidrops-rpa-profile-03"/>
+    <author initials="Y. B." surname="Guo" fullname="Yangfei (Basil) Guo">
+      <organization>Zhongguancun Laboratory</organization>
+    </author>
+    <author initials="X." surname="Wang" fullname="Xiaoliang Wang">
+      <organization>Tsinghua University</organization>
+    </author>
+    <author initials="K." surname="Xu" fullname="Ke Xu">
+      <organization>Tsinghua University</organization>
+    </author>
+    <author initials="Z." surname="liu" fullname="Zhuotao liu">
+      <organization>Tsinghua University</organization>
+    </author>
+    <author initials="L." surname="Qi" fullname="Li Qi">
+      <organization>Tsinghua University</organization>
+    </author>
+    <date day="08" month="December" year="2026"/>
+    <abstract>
+      <t>This document defines a Cryptographic Message Syntax (CMS) protected
+   content type for Route Path Authorization (RPA) objects in the
+   Resource Public Key Infrastructure (RPKI).  An RPA object is a signed
+   statement made by the holder of an Autonomous System (AS) identifier
+   that describes the AS-level route-propagation authorizations it is
+   willing to publish.  The statement identifies permitted upstream and
+   downstream ASes and may constrain the origin ASes and IP prefixes
+   associated with the authorized propagation.  This document specifies
+   the RPA content syntax, its validation procedure, and the semantics
+   of its fields.  An RPA is an authorization declaration; it does not
+   prove the operational existence of an inter-AS connection, establish
+   a mutually agreed relationship, or prove that a route was actually
+   propagated through the declared ASes.</t>
+    </abstract>
+  </front>
+</reference>

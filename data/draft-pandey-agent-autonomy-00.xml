@@ -1,0 +1,28 @@
+<reference anchor="I-D.pandey-agent-autonomy" target="https://datatracker.ietf.org/doc/html/draft-pandey-agent-autonomy-00">
+  <front>
+    <title>Graduated Autonomy for AI Agents: A Profile for Risk-Tiered Delegation and Supervision</title>
+    <seriesInfo name="Internet-Draft" value="draft-pandey-agent-autonomy-00"/>
+    <author initials="K." surname="Pandey" fullname="Karmendra Pandey">
+      <organization>TEKsystems Global Services</organization>
+    </author>
+    <date day="09" month="December" year="2026"/>
+    <abstract>
+      <t>AI agents are increasingly deployed to act over extended periods with
+   limited human supervision, yet deployments lack a common framework
+   for deciding how much autonomy a given agent, performing a given
+   class of task, has earned.  In practice, autonomy is granted by
+   default: an agent is deployed either with a human approving every
+   action, which measurement shows degrades to routine approval, or with
+   broad unsupervised authority, which production incident data shows is
+   premature.  This document defines a graduated autonomy profile: five
+   autonomy levels, the measurable criteria by which an agent-task
+   pairing advances between levels, the control mechanisms each level
+   requires (scoped authorization, budget bounds, audit records,
+   classifier gating, and circuit breakers), and the conditions under
+   which an agent is demoted to a lower level.  The profile composes
+   with session-scoped authorization: authorization decides what an
+   agent MAY do on a single call; graduated autonomy decides how much of
+   that authority the agent may exercise without a human in the loop.</t>
+    </abstract>
+  </front>
+</reference>

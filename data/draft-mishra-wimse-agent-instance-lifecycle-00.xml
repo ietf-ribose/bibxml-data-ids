@@ -1,0 +1,23 @@
+<reference anchor="I-D.mishra-wimse-agent-instance-lifecycle" target="https://datatracker.ietf.org/doc/html/draft-mishra-wimse-agent-instance-lifecycle-00">
+  <front>
+    <title>Identifier Lifecycle and Lineage for Ephemeral AI Agent Instances</title>
+    <seriesInfo name="Internet-Draft" value="draft-mishra-wimse-agent-instance-lifecycle-00"/>
+    <author initials="A." surname="Mishra" fullname="Anurag Mishra"/>
+    <date day="08" month="December" year="2026"/>
+    <abstract>
+      <t>AI agents are frequently instantiated on demand, run for minutes or
+   hours, spawn sub-agents, and then terminate.  The AI Identity
+   Management System (AIMS) framework requires each agent to have a
+   WIMSE identifier that remains stable and is never reassigned, but
+   leaves the identifier namespace and lifecycle to deployments.  This
+   document specifies how Workload Identity in Multi-System Environments
+   (WIMSE) identifiers are assigned to ephemeral AI agent instances.  It
+   distinguishes a stable Agent Identifier from a per-execution Agent
+   Instance Identifier, defines issuer-asserted lineage claims for sub-
+   agent instances, defines an instance lifecycle with an explicit
+   terminal retirement state and non-reuse rules, specifies the
+   treatment of fork, resume and migration, and defines a Security Event
+   Token for signaling instance retirement.</t>
+    </abstract>
+  </front>
+</reference>
