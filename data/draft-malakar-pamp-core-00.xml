@@ -1,0 +1,24 @@
+<reference anchor="I-D.malakar-pamp-core" target="https://datatracker.ietf.org/doc/html/draft-malakar-pamp-core-00">
+  <front>
+    <title>PAMP Core: Identity, Sessions and Key Schedule</title>
+    <seriesInfo name="Internet-Draft" value="draft-malakar-pamp-core-00"/>
+    <author initials="R." surname="Malakar" fullname="Rajdeep Malakar">
+      <organization>Stillpost</organization>
+    </author>
+    <date day="13" month="December" year="2026"/>
+    <abstract>
+      <t>This document defines the cryptographic core of the Private
+   Asynchronous Messaging Protocol (PAMP): the root and device key
+   hierarchy, the account identifier, the hybrid key agreement and key
+   schedule, the ratchet that gives forward secrecy and healing, the
+   per-message authentication by MAC (message authentication code), the
+   AEAD (authenticated encryption with associated data) profiles, and
+   the pairing protocol with its single-use pre-shared secret (PSK).  It
+   carries the properties CONF-1, CONF-2, FS-1, PCS-1, AUTH-1, AUTH-2,
+   DENY-1, PAIR-1, PAIR-2, REPL-1 and DEV-2.  Every message on the wire
+   is deterministic CBOR; this document is authoritative, and its types
+   are also given in CDDL (Concise Data Definition Language) modules in
+   the companion pamp-spec directory.</t>
+    </abstract>
+  </front>
+</reference>

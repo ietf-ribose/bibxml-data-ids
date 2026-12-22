@@ -1,0 +1,33 @@
+<reference anchor="I-D.liu-lsvr-srv6-time-varying-sid" target="https://datatracker.ietf.org/doc/html/draft-liu-lsvr-srv6-time-varying-sid-00">
+  <front>
+    <title>Advertising Time-Varying SRv6 Segment Identifiers in Highly Dynamic Satellite Networks</title>
+    <seriesInfo name="Internet-Draft" value="draft-liu-lsvr-srv6-time-varying-sid-00"/>
+    <author initials="Y." surname="Liu" fullname="Yisong Liu">
+      <organization>China Mobile</organization>
+    </author>
+    <author initials="C." surname="Lin" fullname="Changwang Lin">
+      <organization>New H3C Technologies</organization>
+    </author>
+    <date day="17" month="December" year="2026"/>
+    <abstract>
+      <t>Segment Routing over IPv6 (SRv6) assumes the underlying link states
+   are quasi-static, so a Segment Identifier (SID) once advertised stays
+   usable until explicitly withdrawn.  This assumption fails in Low
+   Earth Orbit (LEO) satellite constellations, where high-speed node
+   mobility causes frequent inter-satellite link setup and teardown,
+   rapid topology change, and variable link quality.  A SID can
+   therefore lose reachability at any time, and the reactive detection
+   and repair of conventional SRv6 are too slow to prevent traffic loss.
+
+   This document specifies a mechanism whereby a device predicts the
+   future validity of an SRv6 SID (Link SID or Node SID) and advertises
+   that prediction through BGP Link-State (BGP-LS).  The mechanism is
+   defined for the BGP-LS SPF Address Family.  Three procedures are
+   defined (SID pre-withdrawal, SID pre-advertisement, and SID validity-
+   period advertisement), all using a new TLV to carry the predicted
+   validity of a SID.  The mechanism improves the correctness of SID
+   selection for new flows; it does not alter forwarding of packets
+   already in flight.</t>
+    </abstract>
+  </front>
+</reference>

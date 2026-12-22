@@ -1,0 +1,33 @@
+<reference anchor="I-D.starkware-oauth-sd-jwt-zk-policy" target="https://datatracker.ietf.org/doc/html/draft-starkware-oauth-sd-jwt-zk-policy-00">
+  <front>
+    <title>Zero-Knowledge Policy Predicates for SD-JWT: Enforcing Hidden Delegation Constraints</title>
+    <seriesInfo name="Internet-Draft" value="draft-starkware-oauth-sd-jwt-zk-policy-00"/>
+    <author initials="A." surname="Balasubramani" fullname="Akash Balasubramani">
+      <organization>StarkWare</organization>
+    </author>
+    <author initials="M." surname="Bareli" fullname="Manor Bareli">
+      <organization>StarkWare</organization>
+    </author>
+    <date day="22" month="December" year="2026"/>
+    <abstract>
+      <t>Selective Disclosure for JWTs (SD-JWT, RFC 9901) lets a Holder hide
+   claims from a Verifier, but a hidden claim cannot be enforced.  When
+   an SD-JWT carries constraints that a Delegate Holder must obey
+   (spending limits, allowed counterparties, delivery windows), the
+   Verifier either sees the constraints or cannot check them.  This
+   document defines a way to commit to a hierarchy of policy constraints
+   inside an SD-JWT or a Delegate SD-JWT and to prove in zero knowledge
+   that a presentation satisfies every committed constraint, without
+   disclosing the constraints.  It defines the zk_policy and zk_proof
+   claims, a Canonical ZK Disclosure Profile, a padded Merkle constraint
+   commitment with tagged padding leaves, a versioned predicate
+   vocabulary, a Merkleized profile of the Token Status List, a
+   canonical public-input transcript, and IANA registries for predicates
+   and proof-system profiles.  The design targets transparent, publicly
+   verifiable proof systems whose soundness rests only on collision-
+   resistant hashing, such as STARKs and Ligero-based systems.  It works
+   on existing RFC 9901 credentials and does not require re-issuance in
+   a new credential format.</t>
+    </abstract>
+  </front>
+</reference>

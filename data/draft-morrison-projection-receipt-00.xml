@@ -1,0 +1,26 @@
+<reference anchor="I-D.morrison-projection-receipt" target="https://datatracker.ietf.org/doc/html/draft-morrison-projection-receipt-00">
+  <front>
+    <title>The Projection Receipt: Binding an Executed Copy of a Document to the Projection Its Parties Agreed</title>
+    <seriesInfo name="Internet-Draft" value="draft-morrison-projection-receipt-00"/>
+    <author initials="B." surname="Morrison" fullname="Blake Morrison">
+      <organization>Alter Meridian Pty Ltd</organization>
+    </author>
+    <date day="12" month="December" year="2026"/>
+    <abstract>
+      <t>This document specifies the projection receipt, a CBOR object signed
+   with COSE that binds an executed copy of a document to the exact
+   projection a set of parties agreed in an accord.  An accord names the
+   bytes it projects, such as a PDF.  The parties then execute that
+   projection somewhere else, whether at a signing service or a counter
+   or with ink and a scanner.  The receipt travels with the executed
+   bytes and carries digests of what was checked, never a verdict.  With
+   their own software and no service in the middle, anyone holding the
+   receipt and the executed copy can check that the executed copy
+   contains the projection and that the outside signer's proof holds,
+   that each party affirmed it with their own Ed25519 key and how fresh
+   the evidence for each of those is.  A relying party reads the outcome
+   as a graded level, and every result that fed the level is reported
+   beside it.</t>
+    </abstract>
+  </front>
+</reference>

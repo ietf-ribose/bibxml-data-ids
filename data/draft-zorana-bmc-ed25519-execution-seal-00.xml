@@ -1,0 +1,20 @@
+<reference anchor="I-D.zorana-bmc-ed25519-execution-seal" target="https://datatracker.ietf.org/doc/html/draft-zorana-bmc-ed25519-execution-seal-00">
+  <front>
+    <title>Out-of-Band BMC Deterministic Power-Clamp and Ed25519 Execution-Seal Telemetry Frame Format</title>
+    <seriesInfo name="Internet-Draft" value="draft-zorana-bmc-ed25519-execution-seal-00"/>
+    <author initials="L." surname="Zorana" fullname="Laela Zorana">
+      <organization>HIGH-PERFORMANCE COMPUTING CORP</organization>
+    </author>
+    <date day="14" month="December" year="2026"/>
+    <abstract>
+      <t>This document specifies an interoperable, out-of-band telemetry and
+   cryptographic execution-seal envelope transmitted over Baseboard
+   Management Controller (BMC), PCIe, SMBus, and uninterruptible power
+   supply (UPS) interfaces for high-density compute clusters.  Each frame
+   binds physical electrical power-clamp state and thermal telemetry to a
+   SHA-256 measurement digest sealed with Ed25519 (RFC 8032), enabling
+   hardware-verifiable service-level compliance and reproducible
+   execution verification across heterogeneous accelerators.</t>
+    </abstract>
+  </front>
+</reference>

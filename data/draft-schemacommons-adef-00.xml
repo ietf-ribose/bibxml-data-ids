@@ -1,0 +1,34 @@
+<reference anchor="I-D.schemacommons-adef" target="https://datatracker.ietf.org/doc/html/draft-schemacommons-adef-00">
+  <front>
+    <title>Agent Definition and Exchange Format (ADEF)</title>
+    <seriesInfo name="Internet-Draft" value="draft-schemacommons-adef-00"/>
+    <author initials="O." surname="SL" fullname="Observalytics SL">
+      <organization>Observalytics SL</organization>
+    </author>
+    <date day="15" month="December" year="2026"/>
+    <abstract>
+      <t>The Agent Definition and Exchange Format (ADEF) is an open, vendor-
+   neutral specification for the portable definition of artificial
+   intelligence agents.  An ADEF document encapsulates an agent's
+   identity, goal, system instructions, large language model (LLM)
+   provider preferences and fallback routing, multi-agent orchestration
+   topology (sequential pipeline, parallel swarm, dynamic routing, and
+   mid-run handoff), tool catalogue (supporting function, MCP, HTTP, and
+   OpenAPI protocols with structured authentication), memory
+   configuration, runtime policy, OpenTelemetry telemetry settings, LLM-
+   as-judge evaluation criteria, compliance controls including data
+   residency and human-in-the-loop approval, and outcome contracts that
+   state how the result of a run can be checked independently.
+
+   An agent defined in ADEF can be validated offline, committed to
+   version control, and imported into any conforming runtime.  This
+   document describes the ADEF data model, field semantics, conformance
+   levels, capability negotiation protocol, the companion Agent State
+   checkpoint schema, the outcome verification record, the outcome
+   summary, and a signature format for all of these documents.
+
+   This document replaces draft-schemacommons-aaif.  The format was
+   previously called the Autonomous Agent Interchange Format (AAIF).</t>
+    </abstract>
+  </front>
+</reference>

@@ -1,0 +1,27 @@
+<reference anchor="I-D.marenamat-grow-scrub-bgp-origin" target="https://datatracker.ietf.org/doc/html/draft-marenamat-grow-scrub-bgp-origin-01">
+  <front>
+    <title>Scrubbing BGP ORIGIN Attribute</title>
+    <seriesInfo name="Internet-Draft" value="draft-marenamat-grow-scrub-bgp-origin-01"/>
+    <author initials="M." surname="Matějka" fullname="Maria Matějka">
+      <organization>CZ.NIC</organization>
+    </author>
+    <author initials="B." surname="Herdes" fullname="Bryton Herdes">
+      <organization>Cloudflare, Inc.</organization>
+    </author>
+    <author initials="I." surname="Xygkou" fullname="Iliana Xygkou">
+      <organization>Georgia Tech</organization>
+    </author>
+    <date day="22" month="December" year="2026"/>
+    <abstract>
+      <t>The ORIGIN attribute no longer serves its original purpose on the
+   Internet.  Yet, the BGP ORIGIN attribute has high priority in the
+   best route selection algorithm, right after the AS_PATH length, and
+   it is being used inconsistently over the Internet to manipulate the
+   route preference of remote ASes.
+
+   This document updates RFC 4271 by proposing new operational guidance
+   around the ORIGIN attribute to better align with the BGP and Internet
+   we have today.</t>
+    </abstract>
+  </front>
+</reference>

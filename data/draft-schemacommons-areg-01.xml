@@ -1,0 +1,31 @@
+<reference anchor="I-D.schemacommons-areg" target="https://datatracker.ietf.org/doc/html/draft-schemacommons-areg-01">
+  <front>
+    <title>Agent Registry (AREG)</title>
+    <seriesInfo name="Internet-Draft" value="draft-schemacommons-areg-01"/>
+    <author initials="O." surname="SL" fullname="Observalytics SL">
+      <organization>Observalytics SL</organization>
+    </author>
+    <date day="15" month="December" year="2026"/>
+    <abstract>
+      <t>The Agent Registry (AREG) is an open, vendor-neutral specification
+   for publishing, discovering, and resolving artificial intelligence
+   (AI) agent definitions.  An AREG registry entry is a lightweight
+   metadata document that records where a specific version of an agent
+   definition can be fetched, who published it, which exact document it
+   is, and who vouches for it.  AREG also defines a REST API that
+   conforming registry servers implement to expose search, resolution,
+   and publication endpoints to consumers and publishers.
+
+   AREG is the discovery and registry layer of the Schema Commons agent
+   stack.  It registers agent definitions written in the Agent
+   Definition and Exchange Format (ADEF, SC-006), which earlier versions
+   of this document called AAIF, and can reference a profile in the
+   Agent Capability and Profile Model (ACPM, SC-014) for richer
+   capability, trust, cost, and service-level information.  This version
+   adds a digest that pins an entry to one document, signatures in the
+   format ADEF itself uses, pointers to an agent's published track
+   record, ownership of an agent identifier, and a description that a
+   registry gives of itself.</t>
+    </abstract>
+  </front>
+</reference>

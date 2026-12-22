@@ -1,0 +1,20 @@
+<reference anchor="I-D.stein-tls-secp384r1-mlkem768" target="https://datatracker.ietf.org/doc/html/draft-stein-tls-secp384r1-mlkem768-00">
+  <front>
+    <title>Post-Quantum Hybrid SecP384r1MLKEM768 Key Agreement for TLS 1.3</title>
+    <seriesInfo name="Internet-Draft" value="draft-stein-tls-secp384r1-mlkem768-00"/>
+    <author initials="Y. J." surname="Stein" fullname="Yaakov (J) Stein">
+      <organization>Allot</organization>
+    </author>
+    <date day="17" month="December" year="2026"/>
+    <abstract>
+      <t>This document defines SecP384r1MLKEM768, a hybrid post-quantum/
+   traditional key agreement group for TLS 1.3 that combines ECDHE over
+   the NIST P-384 curve with ML-KEM-768.  It fills a gap between the
+   groups defined in RFC 10024: it gives a classical component that
+   meets current guidance on elliptic curve sizes, paired with a post-
+   quantum component at the matching NIST security category, without the
+   larger messages of SecP384r1MLKEM1024.  This document requests a
+   codepoint in the TLS Supported Groups registry.</t>
+    </abstract>
+  </front>
+</reference>

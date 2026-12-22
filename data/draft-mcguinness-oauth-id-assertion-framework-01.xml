@@ -1,0 +1,20 @@
+<reference anchor="I-D.mcguinness-oauth-id-assertion-framework" target="https://datatracker.ietf.org/doc/html/draft-mcguinness-oauth-id-assertion-framework-01">
+  <front>
+    <title>OAuth Trust Framework for JWT Authorization Grants</title>
+    <seriesInfo name="Internet-Draft" value="draft-mcguinness-oauth-id-assertion-framework-01"/>
+    <author initials="K." surname="McGuinness" fullname="Karl McGuinness">
+      <organization>Independent</organization>
+    </author>
+    <date day="18" month="December" year="2026"/>
+    <abstract>
+      <t>This document defines how an OAuth authorization server publishes and
+   enforces its requirements for trusting the issuer of a JWT
+   authorization grant.  The server advertises the location of a JSON
+   Trust Policy in its metadata and checks the assertion at the token
+   endpoint.  This document binds these rules to the Identity Assertion
+   JWT Authorization Grant (ID-JAG), and other grant profiles can define
+   their own bindings.  Companion specifications define methods based on
+   OpenID Federation and on authorization by the owner of a DNS domain.</t>
+    </abstract>
+  </front>
+</reference>

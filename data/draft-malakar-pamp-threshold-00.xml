@@ -1,0 +1,22 @@
+<reference anchor="I-D.malakar-pamp-threshold" target="https://datatracker.ietf.org/doc/html/draft-malakar-pamp-threshold-00">
+  <front>
+    <title>Private Asynchronous Messaging Protocol (PAMP): Threshold Custody</title>
+    <seriesInfo name="Internet-Draft" value="draft-malakar-pamp-threshold-00"/>
+    <author initials="R." surname="Malakar" fullname="Rajdeep Malakar">
+      <organization>Stillpost</organization>
+    </author>
+    <date day="13" month="December" year="2026"/>
+    <abstract>
+      <t>This document defines optional threshold custody for the Private
+   Asynchronous Messaging Protocol (PAMP), in two directions.  Root
+   custody: the recovery phrase entropy is split into n shards so that
+   no single custodian, however coerced, can restore an account.  Home
+   custody: a home's signing key is split into shares at creation and
+   not stored whole afterwards, so no single seized operator can forge a
+   receipt, sign a seizure disclosure, or keep a canary alive.  Losing
+   custodians degrades a home to a visible outage, which clients detect
+   through the canary and answer with migration.  Both modes have stated
+   limits, and both are profile choices, not requirements.</t>
+    </abstract>
+  </front>
+</reference>

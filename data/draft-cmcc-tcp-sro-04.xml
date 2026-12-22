@@ -1,0 +1,23 @@
+<reference anchor="I-D.cmcc-tcp-sro" target="https://datatracker.ietf.org/doc/html/draft-cmcc-tcp-sro-04">
+  <front>
+    <title>The Session Identifier Option (SIO)</title>
+    <seriesInfo name="Internet-Draft" value="draft-cmcc-tcp-sro-04"/>
+    <author initials="Z." surname="Luo" fullname="Zhaoyu Luo">
+      <organization>CMCC</organization>
+    </author>
+    <author initials="H." surname="Yan" fullname="Haishuang Yan">
+      <organization>CMCC</organization>
+    </author>
+    <date day="13" month="December" year="2026"/>
+    <abstract>
+      <t>This document defines the Session Identifier Option (SIO), a TCP and
+   UDP option that carries an endpoint identifier in the transport
+   header.  The identifier helps stateful forwarding functions, such as
+   load balancers, source NAT nodes, and private-link network elements,
+   reduce or eliminate per-flow state.  The identifier is opaque and
+   deployment-defined; other uses are possible.  It adds only a few
+   octets to the packets that carry it, and endpoints that do not
+   support it behave as if it were absent.</t>
+    </abstract>
+  </front>
+</reference>

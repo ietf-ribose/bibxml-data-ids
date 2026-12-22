@@ -1,0 +1,28 @@
+<reference anchor="I-D.correa-oauth-aat-flow-labels" target="https://datatracker.ietf.org/doc/html/draft-correa-oauth-aat-flow-labels-03">
+  <front>
+    <title>Flow Labels for Attenuating Agent Tokens</title>
+    <seriesInfo name="Internet-Draft" value="draft-correa-oauth-aat-flow-labels-03"/>
+    <author initials="C. A. C." surname="Bezerra" fullname="Cleiton Augusto Correa Bezerra"/>
+    <date day="15" month="December" year="2026"/>
+    <abstract>
+      <t>An agent that reads content an attacker wrote (a mail, a web page, a
+   tool's output) and then acts (sends, writes, pays) can be steered by
+   that content.  Delegation tokens bound how much authority an agent
+   holds; they say nothing about what the agent has read.  This document
+   defines flow labels for Attenuating Agent Tokens: per-tool marks that
+   say a tool brings untrusted content in (taints) or acts on the world
+   (clean_only), and a narrower set of argument constraints that still
+   apply once the chain is tainted (when_tainted).  It specifies how an
+   enforcement point records taint along a delegation chain, how it
+   decides a call from a tainted chain, how labels attenuate across
+   delegation, and what the decision records.  Conformance vectors are
+   provided.
+
+   An additional profile carries taint with durable, cross-session
+   memory: two further per-tool labels stamp a written item with the
+   writer's taint and taint a chain that recalls a tainted or unattested
+   item, so content written once by a tainted agent is not laundered
+   through a later, clean chain.</t>
+    </abstract>
+  </front>
+</reference>

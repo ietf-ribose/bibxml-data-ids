@@ -1,0 +1,36 @@
+<reference anchor="I-D.kmbr-wimse-agent-directive-signing" target="https://datatracker.ietf.org/doc/html/draft-kmbr-wimse-agent-directive-signing-00">
+  <front>
+    <title>Cryptographic Signing and Verification of Agent Directives</title>
+    <seriesInfo name="Internet-Draft" value="draft-kmbr-wimse-agent-directive-signing-00"/>
+    <author initials="K." surname="Jd" fullname="JD Kilgallin">
+      <organization>Keyfactor</organization>
+    </author>
+    <author initials="J." surname="Mandel" fullname="Joe Mandel">
+      <organization>AKAYLA, Inc.</organization>
+    </author>
+    <author initials="G." surname="Bittencourt" fullname="George Bittencourt">
+      <organization>Microsoft</organization>
+    </author>
+    <author initials="M." surname="Richter" fullname="Mike Richter">
+      <organization>Microsoft</organization>
+    </author>
+    <date day="18" month="December" year="2026"/>
+    <abstract>
+      <t>This document specifies a framework that uses cryptographic signing
+   and verification to achieve provable authenticity, integrity, non-
+   repudiation, and freshness properties for directives issued to
+   autonomous AI agents.  Such directives should be construed as non-
+   deterministic programs, for which these properties are desirable and
+   digital signatures are appropriate as a security measure that may be
+   composed with other controls.  This document profiles existing
+   signature primitives, JSON Web Signature (JWS) [RFC7515] and the
+   Cryptographic Message Syntax (CMS) [RFC5652], and describes their
+   application to specific classes of agent directives.  The framework
+   is designed as a companion to the AI Identity Management System
+   (AIMS) framework for AI agent authentication and authorization
+   [I-D.ietf-wimse-aims] and reuses identity primitives from the
+   Workload Identity in Multi-System Environments (WIMSE) suite where
+   applicable.</t>
+    </abstract>
+  </front>
+</reference>

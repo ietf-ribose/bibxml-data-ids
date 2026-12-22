@@ -1,0 +1,52 @@
+<reference anchor="I-D.venkateswaran-spring-comparison-ddte-rsvp" target="https://datatracker.ietf.org/doc/html/draft-venkateswaran-spring-comparison-ddte-rsvp-00">
+  <front>
+    <title>A Comparison of DDTE and RSVP-TE for SRv6</title>
+    <seriesInfo name="Internet-Draft" value="draft-venkateswaran-spring-comparison-ddte-rsvp-00"/>
+    <author initials="R. M." surname="Venkateswaran" fullname="Rajesh M Venkateswaran">
+      <organization>Cisco Systems, Inc.</organization>
+    </author>
+    <author initials="C." surname="Filsfils" fullname="Clarence Filsfils">
+      <organization>Cisco Systems, Inc.</organization>
+    </author>
+    <author initials="A." surname="Agarwal" fullname="Akash Agarwal">
+      <organization>Rakuten</organization>
+    </author>
+    <author initials="K." surname="Patel" fullname="Keyur Patel">
+      <organization>Arrcus</organization>
+    </author>
+    <author initials="K." surname="Pillai" fullname="Kiran Pillai">
+      <organization>IBM</organization>
+    </author>
+    <author initials="F." surname="Clad" fullname="Francois Clad">
+      <organization>Cisco Systems, Inc.</organization>
+    </author>
+    <date day="19" month="December" year="2026"/>
+    <abstract>
+      <t>This document compares two approaches to Traffic Engineering (TE)
+   with bandwidth reservations in Segment Routing over IPv6 (SRv6)
+   networks: Decentralized Disaggregated Traffic Engineering (DDTE), and
+   the Resource Reservation Protocol - Traffic Engineering (RSVP-TE)
+   over Segment Routing (SR).  DDTE outperforms RSVP-TE over SR on every
+   point of comparison.
+
+   In terms of applicability, DDTE supports all of the following cases,
+   and RSVP-TE over SR none of them: host headends; data centers and
+   data center interconnects; nodes running Linux, Cilium, VPP, SONiC,
+   or a custom network operating system; networks that use eBGP as their
+   only routing protocol; and transit nodes that are reused without any
+   change.
+
+   In terms of control-plane scale and convergence, even when the
+   comparison is restricted to the inner core of the Wide Area Network
+   (WAN), DDTE keeps no state on the transit nodes, whereas RSVP-TE over
+   SR keeps on them the state of every segment list that traverses them,
+   in the order of N^2 sessions for a full mesh of N edge nodes.  DDTE
+   also has neither hop-by-hop signaling nor crankback, and it floods no
+   reservation state in the Interior Gateway Protocol (IGP).
+
+   In terms of operations, the two approaches are equal: DDTE reuses the
+   well-known operational model of a full mesh of auto-bandwidth
+   policies.</t>
+    </abstract>
+  </front>
+</reference>

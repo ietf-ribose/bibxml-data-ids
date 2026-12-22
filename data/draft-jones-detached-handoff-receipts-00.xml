@@ -1,0 +1,30 @@
+<reference anchor="I-D.jones-detached-handoff-receipts" target="https://datatracker.ietf.org/doc/html/draft-jones-detached-handoff-receipts-00">
+  <front>
+    <title>Detached Signed Handoff Receipts for Supply-Chain Custody Edges</title>
+    <seriesInfo name="Internet-Draft" value="draft-jones-detached-handoff-receipts-00"/>
+    <author initials="V." surname="Jones" fullname="Vince Jones">
+      <organization>Entercation Info Inc.</organization>
+    </author>
+    <date day="17" month="December" year="2026"/>
+    <abstract>
+      <t>A third-party logistics (3PL) network is a custody graph: nodes are
+   places and parties, edges are handoffs.  Friction concentrates at
+   boundary edges where count, condition, identity, or money changes
+   legal hands and each party holds a different record.  This document
+   specifies a detached, signed evidence receipt per handoff edge --
+   capture, canonicalize once, SHA-256 digest, detached signature,
+   opaque QR Pair Key reference (grants no access), and offline
+   verification with separate verdicts -- that brands, retailers,
+   carriers, insurers, and auditors can verify without trusting one
+   database alone.
+
+   No API integration is required to start: a Delivery Doc to the
+   institution boundary, export in, receipt out.  This is Outerprise
+   outer integration, outward-in: evidence is delivered to the threshold
+   of the institution boundary, with no integration into its systems
+   required to begin.  No endorsement by any employer, customer,
+   carrier, standards body, or NIST is claimed.  No confidential
+   employer or customer data is used.</t>
+    </abstract>
+  </front>
+</reference>

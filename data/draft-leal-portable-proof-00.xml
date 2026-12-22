@@ -1,0 +1,27 @@
+<reference anchor="I-D.leal-portable-proof" target="https://datatracker.ietf.org/doc/html/draft-leal-portable-proof-00">
+  <front>
+    <title>Portable Proof: A Vendor-Neutral Record for Agent Authority and Action</title>
+    <seriesInfo name="Internet-Draft" value="draft-leal-portable-proof-00"/>
+    <author initials="C." surname="Leal" fullname="Christopher Leal">
+      <organization>Proofable</organization>
+    </author>
+    <date day="20" month="December" year="2026"/>
+    <abstract>
+      <t>AI agents act across application boundaries using credentials that
+   may not describe who authorized a particular action, what scope
+   applied, or whether the authority was current when the action was
+   dispatched.  Existing logs and session tokens are often bound to one
+   service and cannot be verified offline by another party.  This
+   document defines the Portable Proof record model: a canonical JSON
+   subset, a deterministic content identifier called qHash, an
+   algorithm-agile signed envelope, and a verification procedure for
+   records about identity, delegation, authority decisions, and actions.
+   It keeps the record separate from local trust policy and from any
+   claim about an effect outside the statement the issuer signed.  The
+   model is vendor-neutral and framework-neutral and does not require a
+   blockchain.  CAIP-380 is referenced as the multichain profile for
+   did:pkh identifiers and wallet-signed requests.  This is an
+   individual Internet-Draft and is not an IETF standard.</t>
+    </abstract>
+  </front>
+</reference>

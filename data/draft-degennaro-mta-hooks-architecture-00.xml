@@ -1,0 +1,22 @@
+<reference anchor="I-D.degennaro-mta-hooks-architecture" target="https://datatracker.ietf.org/doc/html/draft-degennaro-mta-hooks-architecture-00">
+  <front>
+    <title>Architecture of Mail Transfer Agent (MTA) Hooks</title>
+    <seriesInfo name="Internet-Draft" value="draft-degennaro-mta-hooks-architecture-00"/>
+    <author initials="M." surname="De Gennaro" fullname="Mauro De Gennaro">
+      <organization>Stalwart Labs LLC</organization>
+    </author>
+    <date day="14" month="December" year="2026"/>
+    <abstract>
+      <t>MTA Hooks lets a Mail Transfer Agent (MTA) delegate processing
+   decisions to external services, called scanners, at defined stages of
+   a message's life: during the SMTP transaction that receives it, and
+   after acceptance, when it is routed, transmitted, delivered,
+   deferred, or reported on.  This document describes that delegation at
+   the semantic level: the roles and trust boundaries, the stages and
+   the information and decisions available at each, what the MTA remains
+   authoritative for, how scanner decisions relate to the responsibility
+   an SMTP server accepts when it accepts a message, and the security
+   model.  It defines no message formats and no transport.</t>
+    </abstract>
+  </front>
+</reference>

@@ -1,0 +1,22 @@
+<reference anchor="I-D.ietf-dtn-echo-service" target="https://datatracker.ietf.org/doc/html/draft-ietf-dtn-echo-service-01">
+  <front>
+    <title>BPv7 Echo Service</title>
+    <seriesInfo name="Internet-Draft" value="draft-ietf-dtn-echo-service-01"/>
+    <author initials="R." surname="Taylor" fullname="Rick Taylor">
+      <organization>Aalyria Technologies</organization>
+    </author>
+    <date day="19" month="December" year="2026"/>
+    <abstract>
+      <t>An echo service receives bundles at a well-known endpoint and replies
+   with a response bundle that returns the payload to the originator,
+   letting operators verify end-to-end connectivity and measure round-
+   trip time in Bundle Protocol Version 7 (BPv7) networks.  Echo
+   services are already widely deployed, but existing implementations
+   differ in detail and answer on different service numbers.  This
+   document specifies the behavior they share, gives operational and
+   security guidance for deploying an echo service, offers guidance for
+   the ping clients that use it, and requests IANA registration of a
+   well-known ipn service number.</t>
+    </abstract>
+  </front>
+</reference>

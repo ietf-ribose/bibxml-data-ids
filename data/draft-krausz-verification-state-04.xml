@@ -1,0 +1,43 @@
+<reference anchor="I-D.krausz-verification-state" target="https://datatracker.ietf.org/doc/html/draft-krausz-verification-state-04">
+  <front>
+    <title>The verification.* Constraint Family: Pre-Action Fail-Closed Gates for AI Agent Decisions</title>
+    <seriesInfo name="Internet-Draft" value="draft-krausz-verification-state-04"/>
+    <author initials="J." surname="Krausz" fullname="Joe Krausz">
+      <organization>TK Collective LLC</organization>
+    </author>
+    <date day="09" month="December" year="2026"/>
+    <abstract>
+      <t>This document specifies the verification.* constraint family --- a
+   pre-action, fail-closed gate primitive for AI agent decisions,
+   sibling in shape to the environment.* constraint family.  A
+   verification.* receipt is a JSON Web Signature (JWS) signed artifact
+   carrying a canonical input, a derived binary act/halt output, and a
+   versioned mapping identifier that binds them.  A relying party
+   recomputes the gate locally from signed primitives under the named
+   mapping; the verifier never trusts the issuer's runtime.
+
+   Revision -02 replaced the raw verdict domain of draft-krausz-
+   verification-state-01 (supported/refuted/unverifiable/unknown) with a
+   four-state vocabulary --- verified, contradicted, indeterminate, and
+   not_evaluated --- together with a reason-code mechanism that
+   separates a state's substance from a verifier's own instrument
+   failure, and with an admissibility gate applied before a state is
+   ever assigned.  That revision also introduced evidence pinning: a
+   receipt MAY carry an evidence_set block that content-addresses the
+   sources considered during verification, so that a relying party
+   holding candidate source bytes can check them offline against the
+   issuer's signed commitments.  Repeating the underlying judgment also
+   depends on the evaluation method and its inputs.  Freshness is
+   anchored to the evidence's own retrieved_at timestamp rather than a
+   separately declared validity window.  This shape provides decision
+   explainability and traceability evidence relevant to record-keeping
+   under EU AI Act Article 12.  The format is forward-compatible across
+   mapping revisions: receipts signed under one mapping ID remain
+   verifiable as correct-under-that-mapping after newer mappings ship.
+   The vectors that content-address a mapping document or an evidence
+   set are historical, digest-anchored artifacts and are unchanged by
+   this revision; nothing in this document alters a previously issued
+   digest.</t>
+    </abstract>
+  </front>
+</reference>

@@ -1,0 +1,24 @@
+<reference anchor="I-D.le-comparing-derived-identifiers" target="https://datatracker.ietf.org/doc/html/draft-le-comparing-derived-identifiers-03">
+  <front>
+    <title>Principles for Comparing Independently Derived Identifiers</title>
+    <seriesInfo name="Internet-Draft" value="draft-le-comparing-derived-identifiers-03"/>
+    <author initials="T." surname="Le" fullname="Thanh Le"/>
+    <date day="22" month="December" year="2026"/>
+    <abstract>
+      <t>Protocols and applications often compare independently derived
+   identifiers, such as key thumbprints or content hashes, to test
+   whether separately held inputs represent equivalent sources.  Source
+   equivalence is an application property independent of any derivation
+   algorithm.  Even when cryptographic primitives work as specified,
+   lossy or divergent admission, mapping, derivation, or wire-carrier
+   rules can split equivalent sources or merge non-equivalent ones, and
+   finite output capacity can force false matches.  This Informational
+   document presents architectural principles for such comparisons
+   through a five-element comparison contract.  It clarifies what
+   mismatch, match, and inconclusive outcomes establish -- including
+   output-capacity and adversary-model bounds -- without defining any
+   new format, algorithm, authorization policy, or conformance
+   requirement.</t>
+    </abstract>
+  </front>
+</reference>

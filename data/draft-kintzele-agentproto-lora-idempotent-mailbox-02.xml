@@ -1,0 +1,34 @@
+<reference anchor="I-D.kintzele-agentproto-lora-idempotent-mailbox" target="https://datatracker.ietf.org/doc/html/draft-kintzele-agentproto-lora-idempotent-mailbox-02">
+  <front>
+    <title>Crash-Safe Idempotent Agent Mailbox Receipts over Sub-200-Byte Lossy RF Links (MBX-RECEIPT-v1)</title>
+    <seriesInfo name="Internet-Draft" value="draft-kintzele-agentproto-lora-idempotent-mailbox-02"/>
+    <author initials="J." surname="Kintzele" fullname="Justin D. Kintzele">
+      <organization>J Diesel NY, LLC</organization>
+    </author>
+    <date day="19" month="December" year="2026"/>
+    <abstract>
+      <t>This document specifies a deterministic, fail-closed agent mailbox
+   request, retry, and receipt recovery protocol (MBX-RECEIPT-v1 JSON
+   plus single-frame compact binary wire formats MQ1 for signed
+   requests, MB1 for signed receipts, and MR1 for key-revocation
+   tombstones) for autonomous agents and human-to-agent terminals
+   operating over ultra-low-bandwidth, high-packet-loss, Internet-
+   isolated, non-routable radio links (such as 915 MHz ISM LoRa /
+   Meshtastic LongFast with a strict &lt;= 200-byte payload MTU) without
+   Internet or DNS availability.  Although the compact wire encodings
+   target sub-200-byte RF links, the underlying ownership-fenced claim,
+   reconciliation, and receipt-recovery model is transport-independent.
+
+   The gateway atomically claims each operation durably (IN_FLIGHT)
+   before invoking the execution handler.  A later copy of the same
+   request returns one of seven signed statuses: EXECUTED_ONCE, REFUSED,
+   OUTCOME_UNKNOWN, IN_PROGRESS, EFFECT_UNCONFIRMED,
+   OWNER_LIVENESS_UNDETERMINED, or RECONCILED_CONFIRMED.  Directly
+   observed single execution (EXECUTED_ONCE) is separated from post-
+   crash state convergence (RECONCILED_CONFIRMED), outcome-receipt
+   retrieval is separated from new-execution authorization, and when the
+   executor cannot observe the endpoint, the receipt makes no claim
+   about the physical device.</t>
+    </abstract>
+  </front>
+</reference>
