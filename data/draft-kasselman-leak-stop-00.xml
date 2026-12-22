@@ -1,0 +1,26 @@
+<reference anchor="I-D.kasselman-leak-stop" target="https://datatracker.ietf.org/doc/html/draft-kasselman-leak-stop-00">
+  <front>
+    <title>LEAK STOP: Limiting Exposure of API Keys with a Secret-to-Token OAuth Profile</title>
+    <seriesInfo name="Internet-Draft" value="draft-kasselman-leak-stop-00"/>
+    <author initials="P." surname="Kasselman" fullname="Pieter Kasselman">
+      <organization>Defakto Security</organization>
+    </author>
+    <date day="11" month="December" year="2026"/>
+    <abstract>
+      <t>API keys are long-lived shared secrets used as credentials to
+   authenticate and authorize access to an API.  They are prone to
+   leaking, and a leaked API key must be rotated.  Rotation is
+   operationally complex and frequently causes outages.  This document
+   defines the Secret-to-Token OAuth Profile (STOP).  STOP lets an
+   application obtain a new credential by making a JWT bearer grant
+   request (RFC 7523) to a Key and Access Token Service (KATS).  The
+   application treats the returned credential as opaque.  The credential
+   can be an API key or an OAuth access token, depending on a request
+   parameter.  Because the same protocol returns either, STOP provides a
+   migration path from API keys to OAuth access tokens.  STOP also
+   decouples authentication from authorization.  This provides a second
+   migration path, from static symmetric keys to ephemeral asymmetric
+   keys used for authentication, with a range of options in between.</t>
+    </abstract>
+  </front>
+</reference>

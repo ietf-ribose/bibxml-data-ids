@@ -1,0 +1,24 @@
+<reference anchor="I-D.mih-agent-evidence-request" target="https://datatracker.ietf.org/doc/html/draft-mih-agent-evidence-request-04">
+  <front>
+    <title>Requesting Verifiable Evidence: Messages and an HTTP API</title>
+    <seriesInfo name="Internet-Draft" value="draft-mih-agent-evidence-request-04"/>
+    <author initials="S." surname="Mih" fullname="Steven Mih">
+      <organization>Action State Group, Inc.</organization>
+    </author>
+    <date day="12" month="December" year="2026"/>
+    <abstract>
+      <t>This document defines how one party asks another for verifiable
+   evidence, and what counts as an answer: request and response
+   messages, and an HTTP API that carries them.  It defines no new wire
+   protocol.  A request names a subject and a coverage anchor.  The
+   exchange ends in exactly one of three outcomes: the evidence
+   artifact, a signed refusal with a machine-readable reason, or an
+   absence the requester records when no answer arrives by its deadline.
+   HTTP errors are never refusals.  The same subject under the same
+   anchor yields a byte-identical artifact for every requester, and
+   either party to a recorded exchange may ask the other.  A2A and MCP
+   bindings are also defined.  No evidence format or trust policy is
+   defined.</t>
+    </abstract>
+  </front>
+</reference>

@@ -1,0 +1,22 @@
+<reference anchor="I-D.heggie-pubsign" target="https://datatracker.ietf.org/doc/html/draft-heggie-pubsign-01">
+  <front>
+    <title>Public Sign (_pubsign): DNS-Anchored Domain Signing Discovery for Automated Clients</title>
+    <seriesInfo name="Internet-Draft" value="draft-heggie-pubsign-01"/>
+    <author initials="D." surname="Heggie" fullname="D'Andre Heggie">
+      <organization>Trooth, LLC</organization>
+    </author>
+    <date day="17" month="December" year="2026"/>
+    <abstract>
+      <t>This document specifies Public Sign (_pubsign) version 1, a minimal,
+   vendor-neutral discovery profile that binds a DNS TXT record at
+   "_pubsign.&lt;domain&gt;" to an HTTPS Well-Known JSON Web Key Set (JWKS)
+   document at "/.well-known/pubsign".  Automated clients, AI agents,
+   search indexers, and browsers use this binding to authenticate HTTP
+   Message Signatures (RFC 9421) and digest fields (RFC 9530) emitted by
+   a domain controller for official public records.  Public Sign is the
+   server-to-client counterpart to client-to-server HTTP bot
+   authentication (such as IETF webbotauth), reusing the same RFC 9421
+   and JWKS primitives.</t>
+    </abstract>
+  </front>
+</reference>

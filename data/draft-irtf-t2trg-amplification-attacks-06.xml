@@ -1,0 +1,28 @@
+<reference anchor="I-D.irtf-t2trg-amplification-attacks" target="https://datatracker.ietf.org/doc/html/draft-irtf-t2trg-amplification-attacks-06">
+  <front>
+    <title>Amplification Attacks Using the Constrained Application Protocol (CoAP)</title>
+    <seriesInfo name="Internet-Draft" value="draft-irtf-t2trg-amplification-attacks-06"/>
+    <author initials="J. P." surname="Mattsson" fullname="John Preuß Mattsson">
+      <organization>Ericsson AB</organization>
+    </author>
+    <author initials="G." surname="Selander" fullname="Göran Selander">
+      <organization>Ericsson AB</organization>
+    </author>
+    <author initials="C." surname="Amsüss" fullname="Christian Amsüss"/>
+    <date day="19" month="December" year="2026"/>
+    <abstract>
+      <t>Protecting Internet of Things (IoT) devices against attacks is not
+   enough.  IoT deployments need to make sure that they are not used for
+   Distributed Denial-of-Service (DDoS) attacks.  DDoS attacks are
+   typically done with compromised devices or with amplification attacks
+   using a spoofed source address.  This document gives examples of
+   different theoretical amplification attacks using the Constrained
+   Application Protocol (CoAP).  The goal with this document is to raise
+   awareness and to motivate generic and protocol-specific
+   recommendations on the usage of CoAP.  For each type of attack, the
+   document describes mitigations, such as not using NoSec, validating
+   the address of the peer with the Echo option or a return routability
+   check, and limiting what an unvalidated peer can trigger.</t>
+    </abstract>
+  </front>
+</reference>

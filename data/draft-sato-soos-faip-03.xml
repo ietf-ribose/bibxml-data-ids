@@ -1,0 +1,53 @@
+<reference anchor="I-D.sato-soos-faip" target="https://datatracker.ietf.org/doc/html/draft-sato-soos-faip-03">
+  <front>
+    <title>The Federated Agent Intelligence Protocol (FAIP) for Agentic AI Systems</title>
+    <seriesInfo name="Internet-Draft" value="draft-sato-soos-faip-03"/>
+    <author initials="" surname="Sato" fullname="Tom Sato">
+      <organization>MyAuberge K.K.</organization>
+    </author>
+    <date day="13" month="December" year="2026"/>
+    <abstract>
+      <t>Every governed AI agent session ends with a record of what it tried,
+   what was permitted, what was denied, and whether it succeeded.
+   Across a single operator's deployment, these records feed behavioral
+   trust scores.  Across all operators, they are discarded.  No
+   protocol exists for pooling this behavioral intelligence without
+   exposing the business logic, personal data, or operational details
+   that make individual records sensitive.
+
+   This document defines the Federated Agent Intelligence Protocol
+   (FAIP): the Tier 3 analytics layer of the SOOS protocol family,
+   specifying how aggregate behavioral intelligence is derived from
+   governed agent Event Streams across participating operators, made
+   available to agents and human principals, and protected through
+   privacy-preserving aggregation, data residency controls, and
+   k-anonymity enforcement.
+
+   FAIP does not share individual session records.  It does not expose
+   any operator's proprietary data.  It produces aggregate behavioral
+   signal -- empirical, tamper-evident, distributed -- that no single
+   participant can generate from their own data alone.  FAIP is the
+   first protocol specification for federated behavioral intelligence
+   derived exclusively from cryptographically governed agent activity
+   records.
+
+   This document establishes the FAIP architecture, its relationship
+   to the three-tier analytics model IDP defines, its privacy and
+   data residency framework, and the scope of subsequent FAIP
+   specifications.  Full protocol specification of FAIP query
+   interfaces, federation topology, and aggregation algorithms is
+   deferred to successor documents.
+
+   Version -03 is an editorial revision with no normative content
+   changes: two sibling-draft citations -- one stale, one carrying an
+   incorrect date -- were corrected.  A second citation-currency pass
+   found four further sibling-draft citations that had gone stale
+   against those drafts' current live versions (IDP, CAP, MJWT, AEP)
+   and two AEP section citations that no longer matched AEP's current
+   structure (GEC Query Interface and its Transition Graph Query
+   subsection moved one section later when AEP's
+   Context Package section was inserted ahead of it); all six are
+   corrected here.</t>
+    </abstract>
+  </front>
+</reference>

@@ -1,0 +1,26 @@
+<reference anchor="I-D.jabley-dnsop-selective-rrsig" target="https://datatracker.ietf.org/doc/html/draft-jabley-dnsop-selective-rrsig-00">
+  <front>
+    <title>Selective Inclusion of DNSSEC Signatures in Authoritative Responses</title>
+    <seriesInfo name="Internet-Draft" value="draft-jabley-dnsop-selective-rrsig-00"/>
+    <author initials="J." surname="Abley" fullname="Joe Abley">
+      <organization>Cloudflare</organization>
+    </author>
+    <date day="17" month="December" year="2026"/>
+    <abstract>
+      <t>Signatures made with post-quantum algorithms are much larger than
+   those made with the traditional algorithms in common use with DNSSEC.
+   A zone that is signed with both kinds of algorithm during a
+   transition produces responses that some resolvers, and some of the
+   networks between them and authoritative servers, cannot receive
+   reliably over UDP.  This document allows an authoritative server to
+   omit some of the RRSIG records that cover an RRset in a response sent
+   over UDP, provided that at least one signature remains that every
+   conforming validator is able to use.  Responses with omitted
+   signatures are marked with an Extended DNS Error, and are never sent
+   over stream transports, so that a resolver that wants every signature
+   can always obtain them.  Zone signing requirements are unchanged, and
+   validators need no change to validate the responses.  This document
+   updates RFC 4035.</t>
+    </abstract>
+  </front>
+</reference>

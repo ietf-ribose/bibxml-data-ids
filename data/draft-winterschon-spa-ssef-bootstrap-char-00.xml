@@ -1,0 +1,22 @@
+<reference anchor="I-D.winterschon-spa-ssef-bootstrap-char" target="https://datatracker.ietf.org/doc/html/draft-winterschon-spa-ssef-bootstrap-char-00">
+  <front>
+    <title>Standardized Performance Analysis: IRQ Timing, IRQ Recycling, and Core-Topology Characterization at Bootstrap</title>
+    <seriesInfo name="Internet-Draft" value="draft-winterschon-spa-ssef-bootstrap-char-00"/>
+    <author initials="E." surname="Winterschon" fullname="Eva Winterschon">
+      <organization>YukonSYStems</organization>
+    </author>
+    <date day="21" month="December" year="2026"/>
+    <abstract>
+      <t>Interrupt placement and core pinning are normally set by folklore:
+   rules of thumb carried from other machines, other silicon, other
+   decades.  This document defines the opposite discipline -- a
+   bootstrap stage that measures the machine it actually landed on: IRQ
+   latency and recycling behavior, context-switch cost across the on-die
+   distance ladder, and the NUMA latency matrix, and emits the result as
+   a pinning map.  Placement decisions (adjacent vs. oppositional) are
+   then lookups against measured topology, not constants shipped in a
+   configuration file.  A pinning decision taken without a current
+   characterization is folklore, not tuning.</t>
+    </abstract>
+  </front>
+</reference>

@@ -1,0 +1,22 @@
+<reference anchor="I-D.dobson-ai-decision-receipt" target="https://datatracker.ietf.org/doc/html/draft-dobson-ai-decision-receipt-01">
+  <front>
+    <title>The AI-Decision-Receipt HTTP Response Header Field</title>
+    <seriesInfo name="Internet-Draft" value="draft-dobson-ai-decision-receipt-01"/>
+    <author initials="J. A." surname="Dobson" fullname="Justin Antony Dobson">
+      <organization>Monop Content</organization>
+    </author>
+    <date day="10" month="December" year="2026"/>
+    <abstract>
+      <t>This document defines AI-Decision-Receipt, an HTTP response header
+   field that carries a checkable receipt for a decision made by, or
+   about, an artificial intelligence system: what was decided, where the
+   decision is recorded, a fingerprint of the exact request, and where
+   anyone can verify it without trusting the issuer.  This revision adds
+   an optional binding from the header to a Signed Statement registered
+   at a SCITT Transparency Service, so that the decision can be verified
+   with a standard COSE Receipt, and it profiles the receipt for use
+   with the proposed SCITT common layer for typed statements and cross-
+   statement references.</t>
+    </abstract>
+  </front>
+</reference>

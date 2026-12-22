@@ -1,0 +1,23 @@
+<reference anchor="I-D.av-bubble-pqc" target="https://datatracker.ietf.org/doc/html/draft-av-bubble-pqc-01">
+  <front>
+    <title>Bubble PQC: Object Lifecycle and Composition Rules over Post-Quantum Primitives</title>
+    <seriesInfo name="Internet-Draft" value="draft-av-bubble-pqc-01"/>
+    <author initials="C." surname="Hopley" fullname="Christopher Hopley">
+      <organization>AlgoVoi</organization>
+    </author>
+    <date day="19" month="December" year="2026"/>
+    <abstract>
+      <t>This document specifies Bubble PQC, a composition framework that
+   arranges standardized post-quantum primitives into an object
+   lifecycle for payment envelopes: era-bounded keys, hybrid key
+   establishment, provenance-bound composition, threshold composite
+   authority, quorum-gated destruction, and hybrid-signed revocation
+   lists.  The framework introduces no new hardness assumption.  Its
+   contribution is a rule set: which operations an object lifecycle must
+   permit, which it must refuse, and what evidence each permitted
+   operation must leave behind.  This document names the enforcement
+   point and the check that fails for each rule, so that an implementer
+   can reproduce the behaviour from the rules alone.</t>
+    </abstract>
+  </front>
+</reference>

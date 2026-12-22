@@ -1,0 +1,24 @@
+<reference anchor="I-D.malakar-pamp-groups" target="https://datatracker.ietf.org/doc/html/draft-malakar-pamp-groups-00">
+  <front>
+    <title>Private Asynchronous Messaging Protocol (PAMP): the Epoch Tree</title>
+    <seriesInfo name="Internet-Draft" value="draft-malakar-pamp-groups-00"/>
+    <author initials="R." surname="Malakar" fullname="Rajdeep Malakar">
+      <organization>Stillpost</organization>
+    </author>
+    <date day="13" month="December" year="2026"/>
+    <abstract>
+      <t>This document defines the native group key agreement of the Private
+   Asynchronous Messaging Protocol (PAMP): the epoch tree.  Members
+   occupy the leaves of a padded binary tree whose every node holds a
+   hybrid post-quantum key pair; a commit rotates a member's path with a
+   ladder of hashed secrets, delivers it with hybrid KEM wraps to the
+   copath (one per level in a full tree), and derives the epoch secret
+   at the root.  Commits authenticate under the room's profile (a
+   composite signature, or a deniable epoch MAC), and the delivery
+   service stores the tree as opaque, shaped blobs.  MLS remains as an
+   interop profile with a mapping and a bridge: deployed MLS clients can
+   join a bridged room and get MLS semantics, which is less than PAMP
+   semantics.  The native tree is normative; MLS is not the foundation.</t>
+    </abstract>
+  </front>
+</reference>

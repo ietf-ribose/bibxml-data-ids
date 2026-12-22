@@ -1,0 +1,38 @@
+<reference anchor="I-D.enger-httpbis-http4-wiqc" target="https://datatracker.ietf.org/doc/html/draft-enger-httpbis-http4-wiqc-02">
+  <front>
+    <title>HTTP/4: Mapping HTTP Semantics over the WIQC Decentralized Real-Time Torrent Transport Protocol with Geolocation-Aware Swarm Prioritization</title>
+    <seriesInfo name="Internet-Draft" value="draft-enger-httpbis-http4-wiqc-02"/>
+    <author initials="S." surname="Enger" fullname="Sebastian Enger">
+      <organization>Einzelunternehmen Sebastian Enger</organization>
+    </author>
+    <date day="20" month="December" year="2026"/>
+    <abstract>
+      <t>This document specifies HTTP/4, an application-layer mapping of HTTP
+   semantics over a decentralized, peer-to-peer real-time streaming
+   transport protocol named WIQC (Web-Integrated QUIC-derived Content-
+   swarming).  By design, HTTP/4 enables decentralized real-time
+   streaming and static representation delivery over a cryptographically
+   verified peer swarm rather than unicast client-server connections.
+   WIQC integrates QUIC-derived encrypted UDP stream multiplexing with
+   16 KiB SHA-256 Merkle leaf verification, live sliding-window chunk
+   addressing, Unified Merkle Tree Munro signatures for low-latency live
+   media, mutual TLS 1.3 peer authentication without centralized
+   certificate authorities, and multi-layer NAT traversal.
+
+   Revision -02 hardens and extends Geolocation-Aware Swarm
+   Prioritization (Priority Matching A &gt; B &gt; C) with Geo-ASN Fusion
+   (sub-tiers A0 intra-ASN metro, A1 regional IXP/metro, and A2
+   domestic), privacy-preserving GeoHash quantization (GeoQuant) with
+   epoch-bound discrete spatial perturbation, congestion-aware minimum-
+   RTT hysteresis windows that prevent bufferbloat-induced false
+   demotions, Metro Request Coalescing and Transient Bridge Bursting to
+   eliminate flash-crowd bridge storms, multi-layer strict Carrier-Grade
+   NAT (CGNAT) traversal combining IPv6 preference with regional MASQUE
+   CONNECT-UDP relays, bilateral contribution reciprocity with Sybil-
+   hardened downstream credit receipts, a bounded Swarm-Fallback state
+   machine to unicast HTTP/3, TLS-exporter-bound Swarm ID blinding, and
+   Adaptive Munro-Tree Batching for modern classical and hybrid post-
+   quantum signatures.</t>
+    </abstract>
+  </front>
+</reference>

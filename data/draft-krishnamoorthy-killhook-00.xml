@@ -1,0 +1,32 @@
+<reference anchor="I-D.krishnamoorthy-killhook" target="https://datatracker.ietf.org/doc/html/draft-krishnamoorthy-killhook-00">
+  <front>
+    <title>KillHook: Authenticated Stop Orders and Verified Outcomes for AI Agents</title>
+    <seriesInfo name="Internet-Draft" value="draft-krishnamoorthy-killhook-00"/>
+    <author initials="M. V." surname="Krishnamoorthy" fullname="Mahesh Vaijainthymala Krishnamoorthy">
+      <organization>Independent</organization>
+    </author>
+    <author initials="K. V." surname="Palavesam" fullname="Kuppusamy Vellamadam Palavesam">
+      <organization>Independent</organization>
+    </author>
+    <author initials="V." surname="Thirumalai" fullname="Venkatesan Thirumalai">
+      <organization>Independent</organization>
+    </author>
+    <author initials="K. K." surname="Bandi" fullname="Kalyan kumar Bandi">
+      <organization>Independent</organization>
+    </author>
+    <date day="16" month="December" year="2026"/>
+    <abstract>
+      <t>This document specifies KillHook, a protocol for stopping autonomous
+   AI agents.  It defines a signed stop order that addresses an agent by
+   name, four stop levels, and an outcome report that states which stage
+   of stopping was actually reached for each capability and location the
+   agent held.  KillHook is independent of any agent framework, agent-
+   to-agent protocol or tool protocol: it acts on the capabilities an
+   agent has been granted and on the places it runs, not on messages
+   sent to the agent.  An acknowledgement is never treated as proof that
+   an agent has stopped.  It also specifies a check by which a system
+   that receives a call from an agent asks, before acting, whether the
+   agent has been stopped.</t>
+    </abstract>
+  </front>
+</reference>

@@ -1,0 +1,37 @@
+<reference anchor="I-D.chen-oauth-agent-intent-token" target="https://datatracker.ietf.org/doc/html/draft-chen-oauth-agent-intent-token-05">
+  <front>
+    <title>The Intent Token - A Credential for Delegated User Intent</title>
+    <seriesInfo name="Internet-Draft" value="draft-chen-oauth-agent-intent-token-05"/>
+    <author initials="M." surname="Chen" fullname="Meiling Chen">
+      <organization>China Mobile</organization>
+    </author>
+    <author initials="L." surname="Su" fullname="Li Su">
+      <organization>China Mobile</organization>
+    </author>
+    <author initials="P. C." surname="Liu" fullname="Peter Chunchi Liu">
+      <organization>Huawei</organization>
+    </author>
+    <author initials="B." surname="Morrison" fullname="Blake Morrison"/>
+    <date day="11" month="December" year="2026"/>
+    <abstract>
+      <t>Autonomous AI agents translate high-level natural-language
+   instructions into multi-step chains of downstream API invocations.
+   Traditional OAuth 2.0 binds access tokens to static scopes or
+   resource parameters known at consent time, leaving a semantic gap
+   when an agent determines exact execution parameters at runtime.
+
+   This document defines the Intent Token (intent+jwt): a
+   cryptographically signed, sender-constrained JWT that captures a
+   user-approved authorization bound, a host-attested user instruction,
+   or a device-attested user instruction, together with an upper-bound
+   authorization envelope and optional step-up action triggers.  An
+   Intent Token is never presented directly to a Resource Server.  It is
+   consumed by an Authorization Server or a Policy Decision Point via
+   OAuth 2.0 Token Exchange (RFC 8693), optionally accompanied by an
+   Agent Delegation Proof (ADP), to obtain short-lived, narrowly scoped
+   Downstream Access Tokens.  This document also defines how an Intent
+   Token may be submitted via Pushed Authorization Requests (RFC 9126)
+   to establish or advance a stateful authorization workflow.</t>
+    </abstract>
+  </front>
+</reference>

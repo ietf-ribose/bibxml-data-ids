@@ -1,0 +1,32 @@
+<reference anchor="I-D.das-compiler-residual-execution" target="https://datatracker.ietf.org/doc/html/draft-das-compiler-residual-execution-00">
+  <front>
+    <title>Compiler-Complementary Residual Execution and Dependency Qualification Across Networked Accelerators</title>
+    <seriesInfo name="Internet-Draft" value="draft-das-compiler-residual-execution-00"/>
+    <author initials="S." surname="Das" fullname="Sangam Das">
+      <organization>Independent Inventor</organization>
+    </author>
+    <date day="10" month="December" year="2026"/>
+    <abstract>
+      <t>Problem: after an optimizing compiler and runtime have fused,
+   scheduled and reused work, some physical work still remains that is
+   unnecessary under current inputs, yet no interoperable record lets a
+   networked accelerator verify, at its own acceptance edge, that a
+   cheaper residual computation is exact, current and permitted.
+
+   Proposal: this document specifies experimental records for exchanging
+   immutable dependency-qualified residual manifests, post-compilation
+   event notices, relation certificates and one-use start entitlements
+   between compiler/runtime producers and networked accelerator
+   endpoints, with numerical contracts, currentness checks, exposure
+   accounting and counterfactual benefit evaluation against strong
+   optimized baselines (XLA, CUDA Graphs, HIP graphs).  A valid result
+   is never treated as permission to execute or publish.
+
+   Status: Informational individual contribution.  Patent applications
+   pending (Indian provisional applications 202631147142 and
+   202631148147); first public disclosure https://zenodo.org/
+   records/25034137 and https://zenodo.org/records/25035092.  No grant
+   is asserted.</t>
+    </abstract>
+  </front>
+</reference>

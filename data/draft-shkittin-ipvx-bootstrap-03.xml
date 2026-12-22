@@ -1,0 +1,23 @@
+<reference anchor="I-D.shkittin-ipvx-bootstrap" target="https://datatracker.ietf.org/doc/html/draft-shkittin-ipvx-bootstrap-03">
+  <front>
+    <title>IPvX Network Bootstrap and Trust Establishment</title>
+    <seriesInfo name="Internet-Draft" value="draft-shkittin-ipvx-bootstrap-03"/>
+    <author initials="A." surname="Shkittin" fullname="Alexey Shkittin">
+      <organization>Reliable Communications s.r.o.</organization>
+    </author>
+    <author initials="N." surname="Labaznikov" fullname="Nikolay Labaznikov">
+      <organization>Reliable Communications s.r.o.</organization>
+    </author>
+    <date day="21" month="December" year="2026"/>
+    <abstract>
+      <t>An IPvX node can check its first neighbor before it has an IP
+   address, a route, or a session.  The node requests Ethereum proofs in
+   Ethernet frames.  Starting from a recent finalized block root
+   installed by its operator, it verifies Ethereum finality, the
+   execution state root, the registry keys, and both directions of
+   transit.  This experimental profile specifies the exchange, the
+   checks required before sending HELLO, and recovery when the evidence
+   is incomplete or too old.</t>
+    </abstract>
+  </front>
+</reference>

@@ -1,0 +1,23 @@
+<reference anchor="I-D.malakar-pamp-onion" target="https://datatracker.ietf.org/doc/html/draft-malakar-pamp-onion-00">
+  <front>
+    <title>Private Asynchronous Messaging Protocol (PAMP): Onion Deposits</title>
+    <seriesInfo name="Internet-Draft" value="draft-malakar-pamp-onion-00"/>
+    <author initials="R." surname="Malakar" fullname="Rajdeep Malakar">
+      <organization>Stillpost</organization>
+    </author>
+    <date day="13" month="December" year="2026"/>
+    <abstract>
+      <t>This document defines onion-wrapped deposits for the Private
+   Asynchronous Messaging Protocol (PAMP).  Because a deposit is one-way
+   store-and-forward, the onion needs no circuits, no negotiation and no
+   session state: each layer is a hybrid post-quantum KEM wrap around
+   the next, each hop peels one layer and forwards, and nothing at any
+   hop persists.  There is no reply path: an onion deposit trades the
+   home's signed receipt for hiding the sender's address.  Tor remains
+   an optional profile: the last leg MAY ride a Tor circuit, and a
+   client MAY send the whole deposit inside a Tor circuit where one
+   exists.  The native design exists for where Tor cannot go: bearers
+   that carry store-and-forward bytes, not interactive TCP.</t>
+    </abstract>
+  </front>
+</reference>

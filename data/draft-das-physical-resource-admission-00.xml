@@ -1,0 +1,34 @@
+<reference anchor="I-D.das-physical-resource-admission" target="https://datatracker.ietf.org/doc/html/draft-das-physical-resource-admission-00">
+  <front>
+    <title>Physical Resource Admission and Overhead-Bounded Execution in Networked Accelerators</title>
+    <seriesInfo name="Internet-Draft" value="draft-das-physical-resource-admission-00"/>
+    <author initials="S." surname="Das" fullname="Sangam Das">
+      <organization>Independent Inventor</organization>
+    </author>
+    <date day="10" month="December" year="2026"/>
+    <abstract>
+      <t>Problem: optional hardware optimizations in AI accelerators, memory
+   and radio devices are usually evaluated only when they fire, while
+   their reservations can collide with mandatory refresh, scrub, link or
+   safety service, and their circuits pay area, leakage and timing costs
+   even when disabled.  Networked endpoints have no interoperable way to
+   reserve physical service, prove nonstart, settle actual consumption
+   or advertise honest cost envelopes.
+
+   Proposal: this document specifies experimental records for bounded
+   physical-service reservations over time-indexed resource coordinates,
+   native issue and nonstart evidence, a conservation ledger for
+   budgets, holds, pending exposure, escrow and settlement, power-mode
+   and wake economics, and measured cost envelopes that include
+   disabled-path area, leakage and Fmax effects.  Optional optimization
+   is separated from mandatory authority, and a reservation never grants
+   execution.
+
+   Status: Informational individual contribution.  Patent applications
+   pending (Indian provisional applications 202631147142 and
+   202631148147); first public disclosure https://zenodo.org/
+   records/25034137 and https://zenodo.org/records/25035092.  No grant
+   is asserted.</t>
+    </abstract>
+  </front>
+</reference>

@@ -1,0 +1,25 @@
+<reference anchor="I-D.jones-detached-ml-dsa-87-migration-receipts" target="https://datatracker.ietf.org/doc/html/draft-jones-detached-ml-dsa-87-migration-receipts-00">
+  <front>
+    <title>Detached ML-DSA-87 Sealing Receipts for Frozen Artifacts</title>
+    <seriesInfo name="Internet-Draft" value="draft-jones-detached-ml-dsa-87-migration-receipts-00"/>
+    <author initials="V." surname="Jones" fullname="Vince Jones">
+      <organization>Entercation Info Inc.</organization>
+    </author>
+    <date day="17" month="December" year="2026"/>
+    <abstract>
+      <t>This document records a local synthetic ML-DSA-87 sealing exercise
+   over an unchanged frozen artifact.  A detached Canon_v1 statement
+   binds the original artifact digest and a predecessor statement
+   digest; a synthetic ML-DSA-87 key signs the exact statement bytes.
+   The supplied packet includes the original, statement, public key,
+   signature, manifest, verifier, and checksums.
+
+   The result is a reproducible local test record, not a verified
+   Ed25519-to-ML-DSA-87 migration, not a live application seal, and not
+   a production deployment.  Legacy signature verification, signer
+   authorization, COSE interoperability, C-Mail transport and delivery,
+   and recipient acceptance remain NOT_RUN or WITHHELD as specified in
+   the packet.</t>
+    </abstract>
+  </front>
+</reference>

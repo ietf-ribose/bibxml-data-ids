@@ -1,0 +1,25 @@
+<reference anchor="I-D.toutain-schc-rule-action" target="https://datatracker.ietf.org/doc/html/draft-toutain-schc-rule-action-00">
+  <front>
+    <title>Actions for Static Context Header Compression (SCHC) Rules</title>
+    <seriesInfo name="Internet-Draft" value="draft-toutain-schc-rule-action-00"/>
+    <author initials="L." surname="Toutain" fullname="Laurent Toutain">
+      <organization>IMT Atlantique</organization>
+    </author>
+    <author initials="A." surname="Minaburo" fullname="Ana Minaburo">
+      <organization>Consultant</organization>
+    </author>
+    <date day="16" month="December" year="2026"/>
+    <abstract>
+      <t>In the SCHC framework, selecting a compression Rule triggers the
+   compression of the packet, and the best compression result is sent to
+   the other end.  This document introduces the Rule Action, which
+   extends this behavior: after the matching phase, when a Rule is
+   selected, the packet is handed over to a local process named by the
+   Action.  Depending on the Action, the compression is either stopped,
+   or continues and the SCHC Packet is still sent.  An Action can be
+   used to answer on behalf of a Device, for instance a ping proxy where
+   the SCHC Core answers ICMPv6 Echo Requests, or to trigger Rule
+   management functions.</t>
+    </abstract>
+  </front>
+</reference>

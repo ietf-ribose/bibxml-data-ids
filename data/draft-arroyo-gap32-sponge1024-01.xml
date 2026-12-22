@@ -1,0 +1,29 @@
+<reference anchor="I-D.arroyo-gap32-sponge1024" target="https://datatracker.ietf.org/doc/html/draft-arroyo-gap32-sponge1024-01">
+  <front>
+    <title>GAP-32 Sponge-1024 Permutation, Blok AEAD, and Constant-Time MAC</title>
+    <seriesInfo name="Internet-Draft" value="draft-arroyo-gap32-sponge1024-01"/>
+    <author initials="J. E. A." surname="Carmona" fullname="Junior Enrique Arroyo Carmona">
+      <organization>Arroyo Riemann Technologies SpA</organization>
+    </author>
+    <date day="10" month="December" year="2026"/>
+    <abstract>
+      <t>This document specifies Sponge-1024, a 1024-bit table-free, constant-
+   time ARX-multiplicative cryptographic permutation (24 bijective
+   rounds, zero S-box lookup tables), together with its high-capacity
+   duplex authenticated encryption mode Blok AEAD (rate r = 512 bits,
+   capacity c = 512 bits, 256-bit key, 192-bit nonce, 256-bit
+   authentication tag), the GAP32-V5 keyed-first MAC, and the IANA
+   Private Enterprise Number 67975 OID registry subtree.
+
+   Version -01 isolates the core symmetric primitives, incorporates
+   official IANA PEN 67975 object identifiers, references reproducible
+   Known Answer Tests (KATs) in the public MIT repository, and
+   summarizes formal and empirical reduced-round cryptanalysis (Z3
+   64-bit SMT, OR-Tools CP-SAT, truncated/impossible differential,
+   boomerang quartet, integral cube, rotational, and linear probes).
+   All mode-level security bounds hold strictly within the ideal-
+   permutation sponge/duplex model; public independent cryptanalysis is
+   explicitly invited.</t>
+    </abstract>
+  </front>
+</reference>

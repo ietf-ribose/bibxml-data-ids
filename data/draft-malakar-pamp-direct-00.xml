@@ -1,0 +1,23 @@
+<reference anchor="I-D.malakar-pamp-direct" target="https://datatracker.ietf.org/doc/html/draft-malakar-pamp-direct-00">
+  <front>
+    <title>Private Asynchronous Messaging Protocol (PAMP): the Direct Channel</title>
+    <seriesInfo name="Internet-Draft" value="draft-malakar-pamp-direct-00"/>
+    <author initials="R." surname="Malakar" fullname="Rajdeep Malakar">
+      <organization>Stillpost</organization>
+    </author>
+    <date day="13" month="December" year="2026"/>
+    <abstract>
+      <t>This document defines the native transport of the Private
+   Asynchronous Messaging Protocol (PAMP): the direct channel.  The
+   channel is two messages, authenticates the home by its pinned
+   composite key, negotiates nothing, and contains no names and no
+   certificates.  It exists because the inherited transport stack (TLS
+   with X.509 certificates, Encrypted Client Hello and ALPN) solves
+   problems PAMP does not have and creates problems PAMP must then work
+   around.  The HTTPS and TLS binding remains, unchanged, as a
+   camouflage profile: a censored path is not distinguishable from
+   ordinary web traffic, and that cover is the reason to carry two
+   transports.</t>
+    </abstract>
+  </front>
+</reference>

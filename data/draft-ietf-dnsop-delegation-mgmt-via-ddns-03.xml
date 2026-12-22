@@ -1,0 +1,37 @@
+<reference anchor="I-D.ietf-dnsop-delegation-mgmt-via-ddns" target="https://datatracker.ietf.org/doc/html/draft-ietf-dnsop-delegation-mgmt-via-ddns-03">
+  <front>
+    <title>Automating DNS Delegation Management via DDNS</title>
+    <seriesInfo name="Internet-Draft" value="draft-ietf-dnsop-delegation-mgmt-via-ddns-03"/>
+    <author initials="J." surname="Stenstam" fullname="Johan Stenstam">
+      <organization>The Swedish Internet Foundation</organization>
+    </author>
+    <author initials="E." surname="Bergström" fullname="Erik Bergström">
+      <organization>The Swedish Internet Foundation</organization>
+    </author>
+    <author initials="L." surname="Fernandez" fullname="Leon Fernandez">
+      <organization>The Swedish Internet Foundation</organization>
+    </author>
+    <author initials="P." surname="Thomassen" fullname="Peter Thomassen">
+      <organization>deSEC</organization>
+    </author>
+    <date day="11" month="December" year="2026"/>
+    <abstract>
+      <t>Delegation information (i.e., the NS RRset, possible glue, possible
+   DS records) should always be kept consistent between child zone and
+   parent zone.  However, in practice that is not always the case.
+
+   This document specifies a mechanism for automating the necessary
+   updates, based on DNS Dynamic Updates (DDNS) secured with SIG(0)
+   signatures, sent from the child to the parent.  The target of the
+   update is discovered via the DSYNC record defined in RFC 9859.  The
+   mechanism does not require the child zone to be DNSSEC-signed.
+
+   TO BE REMOVED: This document is being collaborated on in Github at:
+   https://github.com/johanix/draft-ietf-dnsop-delegation-mgmt-via-ddns
+   (https://github.com/johanix/draft-ietf-dnsop-delegation-mgmt-via-
+   ddns).  The most recent working version of the document, open issues,
+   etc, should all be available there.  The authors (gratefully) accept
+   pull requests.</t>
+    </abstract>
+  </front>
+</reference>

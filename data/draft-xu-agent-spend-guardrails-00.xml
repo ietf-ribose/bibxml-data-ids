@@ -1,0 +1,24 @@
+<reference anchor="I-D.xu-agent-spend-guardrails" target="https://datatracker.ietf.org/doc/html/draft-xu-agent-spend-guardrails-00">
+  <front>
+    <title>Bounded Mandate Envelopes and Circuit Breakers for Autonomous AI Agent Spending</title>
+    <seriesInfo name="Internet-Draft" value="draft-xu-agent-spend-guardrails-00"/>
+    <author initials="D." surname="Xu" fullname="Danny Xu">
+      <organization>TunaPay</organization>
+    </author>
+    <date day="17" month="December" year="2026"/>
+    <abstract>
+      <t>Autonomous software agents increasingly initiate online purchases,
+   subscriptions, and cloud API top-ups on behalf of end users.
+   Existing delegation models often conflate broad tool access with
+   unbounded financial exposure, creating risks from prompt injection,
+   retry loops, and forgotten mandates.
+
+   This document specifies an informational, transport-agnostic software
+   architecture and JSON data model for Bounded Mandate Envelopes (BME),
+   deterministic two-strike circuit breakers, and one-step mandate
+   revocation at the consumer-facing software authorisation layer.  It
+   does not define payment settlement rails or modify regulated
+   financial protocols.</t>
+    </abstract>
+  </front>
+</reference>

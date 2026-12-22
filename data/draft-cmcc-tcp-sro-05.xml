@@ -1,0 +1,26 @@
+<reference anchor="I-D.cmcc-tcp-sro" target="https://datatracker.ietf.org/doc/html/draft-cmcc-tcp-sro-05">
+  <front>
+    <title>The Session Identifier Option (SIO)</title>
+    <seriesInfo name="Internet-Draft" value="draft-cmcc-tcp-sro-05"/>
+    <author initials="Z." surname="Luo" fullname="Zhaoyu Luo">
+      <organization>CMCC</organization>
+    </author>
+    <author initials="H." surname="Yan" fullname="Haishuang Yan">
+      <organization>CMCC</organization>
+    </author>
+    <date day="17" month="December" year="2026"/>
+    <abstract>
+      <t>This document defines the Session Identifier Option (SIO), a TCP and
+   UDP option that carries an opaque, deployment-defined identifier in
+   the transport header.  LOCAL-ID publishes the sender's identifier and
+   PEER-ID carries the peer's, so stateful forwarding functions in
+   either direction, such as load balancers, source NAT nodes, and
+   private-link network elements, can locate the endpoint that holds a
+   flow's state and reduce or eliminate per-flow state.  The identifier
+   is 0 to 8 octets (2 by default), and the option is 2 + N octets long
+   (4 + N with the experimental Kind); retransmission mode carries it
+   only on handshakes and timeout retransmissions.  Endpoints that do
+   not support the SIO behave as if it were absent.</t>
+    </abstract>
+  </front>
+</reference>

@@ -1,0 +1,40 @@
+<reference anchor="I-D.fu-sidrops-rpki-common-diagnostic-interface" target="https://datatracker.ietf.org/doc/html/draft-fu-sidrops-rpki-common-diagnostic-interface-00">
+  <front>
+    <title>A Common Diagnostic Interface for RPKI Object Validation</title>
+    <seriesInfo name="Internet-Draft" value="draft-fu-sidrops-rpki-common-diagnostic-interface-00"/>
+    <author initials="Y." surname="Fu" fullname="Yonghong Fu">
+      <organization>Zhongguancun Laboratory</organization>
+    </author>
+    <author initials="M." surname="Xu" fullname="Mingwei Xu">
+      <organization>Tsinghua</organization>
+    </author>
+    <author initials="Y." surname="Wang" fullname="Yangyang Wang">
+      <organization>Tsinghua University</organization>
+    </author>
+    <author initials="J." surname="Zhang" fullname="Jia Zhang">
+      <organization>The Hong Kong Polytechnic University</organization>
+    </author>
+    <date day="19" month="December" year="2026"/>
+    <abstract>
+      <t>The Resource Public Key Infrastructure (RPKI) enables Relying Parties
+   (RPs) to validate digitally signed objects that authorize the use of
+   Internet number resources.  However, existing RP implementations
+   primarily expose derived routing information, such as Validated ROA
+   Payloads (VRPs), while detailed validation diagnostics for individual
+   RPKI objects are generally not available in a standardized and
+   interoperable form.  This limits operational visibility and
+   complicates troubleshooting and cross-implementation analysis.
+
+   This document defines a common information model for an RP diagnostic
+   interface that exposes multi-level RPKI validation metadata to
+   monitoring systems, network management systems, diagnostic tools, and
+   other external applications.  The model specifies metadata for object
+   identification, validation states, and validation context.  It is
+   independent of specific RP implementations and supports different
+   protocol bindings for an RP diagnostic northbound interface.  This
+   document does not modify RPKI validation procedures; it standardizes
+   the structure and semantics of validation metadata produced during
+   normal RP operation.</t>
+    </abstract>
+  </front>
+</reference>
