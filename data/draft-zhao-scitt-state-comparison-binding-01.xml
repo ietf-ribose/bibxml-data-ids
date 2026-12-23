@@ -1,0 +1,27 @@
+<reference anchor="I-D.zhao-scitt-state-comparison-binding" target="https://datatracker.ietf.org/doc/html/draft-zhao-scitt-state-comparison-binding-01">
+  <front>
+    <title>State-Comparison Binding for Agent Action Records</title>
+    <seriesInfo name="Internet-Draft" value="draft-zhao-scitt-state-comparison-binding-01"/>
+    <author initials="X." surname="Zhao" fullname="Xinghua Zhao">
+      <organization>SynomosAI</organization>
+    </author>
+    <date day="22" month="December" year="2026"/>
+    <abstract>
+      <t>Records of agent action increasingly carry a state commitment: the
+   revision of the controlled procedure under which an action was taken.
+   That commitment is anchored at the time of the action, which leaves a
+   question that arises later, in audit.  Between production and
+   verification the controlled state may have moved, and a verifier
+   holding only the record cannot distinguish "the state never moved"
+   from "the state moved and nobody looked".
+
+   This document defines a compared_state member that names, inside the
+   digest-covered payload, which state a check was measured against,
+   together with four processing rules and a vector mapping.  Revision
+   -01 adds a section on the relationship between this present-state
+   comparison and point-in-time questions about the same log, so that a
+   bound is not mistaken for an answer, and restates the author
+   affiliation and address fields.</t>
+    </abstract>
+  </front>
+</reference>

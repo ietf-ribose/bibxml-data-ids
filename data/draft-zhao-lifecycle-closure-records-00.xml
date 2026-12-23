@@ -1,0 +1,29 @@
+<reference anchor="I-D.zhao-lifecycle-closure-records" target="https://datatracker.ietf.org/doc/html/draft-zhao-lifecycle-closure-records-00">
+  <front>
+    <title>Recording Lifecycle Events, Responses and Closure for Agent Evidence</title>
+    <seriesInfo name="Internet-Draft" value="draft-zhao-lifecycle-closure-records-00"/>
+    <author initials="X." surname="Zhao" fullname="Xinghua Zhao">
+      <organization>SynomosAI</organization>
+    </author>
+    <date day="22" month="December" year="2026"/>
+    <abstract>
+      <t>An evidence trail that grows a record for every event is not tracking
+   responsibility; it is logging traffic.  Two failures follow from that
+   habit.  First, an event that changes no finding and no applicable
+   decision still produces an artifact, so the record count measures
+   activity rather than accountability.  Second, when an intervention
+   does occur, the presence of a changed state is read as proof that the
+   intervention executed and was verified, which is a different question
+   with a different answer.
+
+   This document defines how lifecycle events, responses and closure are
+   recorded so that three layers stay separately identifiable: the
+   technical finding, the decision taken under an applicable policy, and
+   the organizational response.  It states when a response record may be
+   minted and what must witness it, how two kinds of response are
+   distinguished by what they reference, what three items closure
+   requires, and how independence of the layers can be tested rather
+   than asserted.</t>
+    </abstract>
+  </front>
+</reference>

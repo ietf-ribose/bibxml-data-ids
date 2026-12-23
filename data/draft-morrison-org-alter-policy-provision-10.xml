@@ -1,0 +1,30 @@
+<reference anchor="I-D.morrison-org-alter-policy-provision" target="https://datatracker.ietf.org/doc/html/draft-morrison-org-alter-policy-provision-10">
+  <front>
+    <title>Policy Provision and Governance Inheritance from an Organisational Identity Substrate</title>
+    <seriesInfo name="Internet-Draft" value="draft-morrison-org-alter-policy-provision-10"/>
+    <author initials="B." surname="Morrison" fullname="Blake Morrison">
+      <organization>Alter Meridian Pty Ltd</organization>
+    </author>
+    <date day="23" month="December" year="2026"/>
+    <abstract>
+      <t>An agent runtime that acts under an organisation's rules receives
+   those rules in a form specific to each deployment, and the audit
+   records it sends back are specific to each deployment too.  This memo
+   specifies two elements that two implementations would have to agree
+   on.  The first is an enforcement-gate specification.  It is a list of
+   rules in which each rule carries a trigger predicate over a tool
+   invocation's name and arguments together with an action (block,
+   prompt for confirmation or allow with audit), an applicability scope
+   and an explanation.  When several rules match, the most restrictive
+   action prevails.  The second is an audit-signal record that the
+   runtime submits to an append-only ingestion endpoint.  Both are
+   exposed as typed Model Context Protocol surfaces of an organisational
+   identity substrate.  The runtime resolves the substrate at session
+   start from a manifest source.  A principal bound to more than one
+   substrate operates under the strictest applicable gate, and no
+   substrate learns of another.  The memo is Informational.  The only
+   implementation is the author's own substrate, and no agent runtime
+   yet fetches policy this way.</t>
+    </abstract>
+  </front>
+</reference>

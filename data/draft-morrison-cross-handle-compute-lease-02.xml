@@ -1,0 +1,31 @@
+<reference anchor="I-D.morrison-cross-handle-compute-lease" target="https://datatracker.ietf.org/doc/html/draft-morrison-cross-handle-compute-lease-02">
+  <front>
+    <title>Cross-Handle Compute Lease: Identity-Addressed Bounded Execution Over an Agent-Frame Substrate</title>
+    <seriesInfo name="Internet-Draft" value="draft-morrison-cross-handle-compute-lease-02"/>
+    <author initials="B." surname="Morrison" fullname="Blake Morrison">
+      <organization>Alter Meridian Pty Ltd</organization>
+    </author>
+    <date day="23" month="December" year="2026"/>
+    <abstract>
+      <t>This memo specifies a Cross-Handle Compute Lease.  The lease is a
+   bounded, revocable and turn-metered primitive by which one identity-
+   bound principal asks for a defined task to run on the machine of a
+   different principal over an existing agent-frame substrate.  Each of
+   the two principals is addressed by a ~handle.  The lease moves
+   general computation between identities without opening an inbound
+   network path on the host's machine and without exposing a network
+   endpoint to the borrower; the address is the identity and the
+   transport is the identity-event stream.  The memo specifies four
+   frame kinds for the lease lifecycle and a four-rung trust ladder
+   under which one envelope serves intra-organisational, cross-
+   organisational, datacentre and open-market deployments.  It also
+   specifies an isolation requirement that holds at every rung and an
+   identity-inference exclusion invariant that prevents the leased
+   computation from performing inference about the host.  In its turn-
+   metered settlement model the lease value passes between the two
+   parties unsplit and the protocol operator holds no other party's
+   funds.  Sessions between machines held by the same ~handle are
+   outside the memo's scope.</t>
+    </abstract>
+  </front>
+</reference>

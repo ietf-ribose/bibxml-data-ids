@@ -1,0 +1,31 @@
+<reference anchor="I-D.ezell-wimse-delegation-interop-profile" target="https://datatracker.ietf.org/doc/html/draft-ezell-wimse-delegation-interop-profile-01">
+  <front>
+    <title>Interoperability Profile for Cross-Runtime Agentic Delegation and Execution Provenance</title>
+    <seriesInfo name="Internet-Draft" value="draft-ezell-wimse-delegation-interop-profile-01"/>
+    <author initials="T." surname="Ezell" fullname="Theo Ezell">
+      <organization>Ezell Applied Intelligence</organization>
+    </author>
+    <author initials="M." surname="Sergeev" fullname="Mikhail Sergeev">
+      <organization>Independent Researcher</organization>
+    </author>
+    <date day="22" month="December" year="2026"/>
+    <abstract>
+      <t>Autonomous and semi-autonomous AI agent workflows increasingly span
+   multiple execution runtimes, tool servers, and trust boundaries.
+   Delegation across these hops introduces security and operational
+   hazards when identity, scope attenuation, proof-of-possession, replay
+   protection, revocation state, and execution provenance are enforced
+   inconsistently or interpreted differently by inline policy gates and
+   downstream audit systems.
+
+   This document defines a concrete, deterministic HTTP and JSON
+   interoperability profile for cross-runtime agentic delegation and
+   execution provenance over Workload Identity in Multi-System
+   Environments (WIMSE) and OAuth 2.0 / DPoP mechanisms.  It establishes
+   canonical claim and header conventions, fail-closed verification
+   rules, single-use grant lifecycle state handling (including lost-
+   response retry ambiguity), structured audit record correlation, and a
+   baseline conformance test matrix.</t>
+    </abstract>
+  </front>
+</reference>

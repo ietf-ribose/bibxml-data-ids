@@ -1,0 +1,32 @@
+<reference anchor="I-D.morrison-signed-policy-conferral" target="https://datatracker.ietf.org/doc/html/draft-morrison-signed-policy-conferral-02">
+  <front>
+    <title>Signed Policy Conferral and Population Distribution with an Exclusion Proof</title>
+    <seriesInfo name="Internet-Draft" value="draft-morrison-signed-policy-conferral-02"/>
+    <author initials="B." surname="Morrison" fullname="Blake Morrison">
+      <organization>Alter Meridian Pty Ltd</organization>
+    </author>
+    <date day="23" month="December" year="2026"/>
+    <abstract>
+      <t>This memo specifies signed policy conferral, a way to distribute an
+   enforceable defensive policy to a population of recipients.  A
+   conferral envelope carries a policy artefact that a recipient applies
+   and a signature block that needs a quorum of independent signers.  It
+   also carries a staged-rollout directive that confines the first
+   distribution to a bounded cohort.  Its fourth part is an exclusion
+   proof showing that the policy passed a published test for the
+   sensitive method or data it was derived from.
+
+   The exclusion proof is one use of a general object that this memo
+   also specifies, the outcome attestation.  A prover signs a zero-
+   knowledge proof that a defined outcome occurred against a stated
+   target.  The proof discloses neither the method that produced the
+   outcome nor the data the method consumed.
+
+   The envelope travels in the identity-keyed frame of the agent-channel
+   fan-out memo, and both objects are signed with COSE or JOSE without
+   any new transport or signature algorithm.  The memo covers the many-
+   recipient case that the briefing-and-binding envelope memo excludes
+   from its scope.</t>
+    </abstract>
+  </front>
+</reference>

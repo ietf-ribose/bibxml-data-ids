@@ -1,0 +1,25 @@
+<reference anchor="I-D.morrison-substrate-provenance-grammar" target="https://datatracker.ietf.org/doc/html/draft-morrison-substrate-provenance-grammar-06">
+  <front>
+    <title>Substrate-Provenance Annotation Grammar for Large-Language-Model Output</title>
+    <seriesInfo name="Internet-Draft" value="draft-morrison-substrate-provenance-grammar-06"/>
+    <author initials="B." surname="Morrison" fullname="Blake Morrison">
+      <organization>Alter Meridian Pty Ltd</organization>
+    </author>
+    <date day="23" month="December" year="2026"/>
+    <abstract>
+      <t>This memo specifies a wire-level annotation grammar by which a large-
+   language-model output may carry, at emission and at the granularity
+   of an individual assertion, a provenance label drawn from a closed
+   enumerated vocabulary of substrate-class identifiers.  The memo
+   defines the closed vocabulary and the per-assertion attachment form.
+   It also defines the admissibility discipline a relying party may
+   apply to the labels.  Two terminal output states, unverified-
+   inference and decayed-to-uncertainty, have equal rank with assertion
+   and denial.  The memo specifies the wire grammar by which a relying
+   party may inspect what an inference system did with respect to the
+   substrates it consulted, and places no requirement on what an
+   inference system emits.  The concrete encoding is left to the
+   implementation.  The memo is Informational.</t>
+    </abstract>
+  </front>
+</reference>

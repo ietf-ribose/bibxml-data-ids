@@ -1,0 +1,22 @@
+<reference anchor="I-D.schrock-webauthn-action-approval" target="https://datatracker.ietf.org/doc/html/draft-schrock-webauthn-action-approval-01">
+  <front>
+    <title>Passkey Approval and Current Authority for Actions between Companies</title>
+    <seriesInfo name="Internet-Draft" value="draft-schrock-webauthn-action-approval-01"/>
+    <author initials="I." surname="Schrock" fullname="Iman Schrock">
+      <organization>EMILIA Protocol, Inc.</organization>
+    </author>
+    <date day="22" month="December" year="2026"/>
+    <abstract>
+      <t>A company is asked to act for another company, for example to change
+   the bank account it pays.  It needs two answers before it acts.  Did
+   the other company's approver agree to exactly this action?  Can that
+   person, and any software agent acting for them, still act for that
+   company now?  This document defines an experimental way to get both.
+   The first answer uses an ordinary WebAuthn ceremony with random
+   challenges that both sides record before the approver is asked.  The
+   second uses OAuth 2.0 Token Introspection with a signed response.
+   This version withdraws the challenge construction in version -00.  It
+   requires no change to WebAuthn.</t>
+    </abstract>
+  </front>
+</reference>
