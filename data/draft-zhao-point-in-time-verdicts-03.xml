@@ -1,0 +1,29 @@
+<reference anchor="I-D.zhao-point-in-time-verdicts" target="https://datatracker.ietf.org/doc/html/draft-zhao-point-in-time-verdicts-03">
+  <front>
+    <title>Point-in-Time Verdicts for Anchored Transparency Logs</title>
+    <seriesInfo name="Internet-Draft" value="draft-zhao-point-in-time-verdicts-03"/>
+    <author initials="X." surname="Zhao" fullname="Xinghua Zhao">
+      <organization>SynomosAI</organization>
+    </author>
+    <date day="24" month="December" year="2026"/>
+    <abstract>
+      <t>A question of the form "was this entry in the log at time T" is often
+   answered with whatever the log says now.  When the log's earliest
+   anchor postdates T, that answer is not merely imprecise: it silently
+   converts an upper bound into a claim about the past.  A verifier that
+   reports "absent" for a T preceding the first anchor has asserted
+   something the evidence cannot carry, and the assertion is
+   indistinguishable, in the verdict, from a real exclusion.
+
+   This document separates four outcomes for a point-in-time question:
+   present at T, absent at T, held by a later anchor, and not evaluable.
+   It states the conditions under which each may be returned, requires
+   that the upper-bound outcome never be folded into presence or
+   absence, and requires that an unauthenticated log head never support
+   a verdict even when T follows an anchor.  Each requirement is paired
+   with a test that a conforming implementation reports as failing when
+   the requirement is removed, and the fold of the upper-bound outcome
+   into absence is itself a required negative control.</t>
+    </abstract>
+  </front>
+</reference>

@@ -1,0 +1,28 @@
+<reference anchor="I-D.jabley-dnsop-bundle-query" target="https://datatracker.ietf.org/doc/html/draft-jabley-dnsop-bundle-query-00">
+  <front>
+    <title>The BUNDLE Pseudo Query Type</title>
+    <seriesInfo name="Internet-Draft" value="draft-jabley-dnsop-bundle-query-00"/>
+    <author initials="J." surname="Abley" fullname="Joe Abley">
+      <organization>Cloudflare</organization>
+    </author>
+    <date day="24" month="December" year="2026"/>
+    <abstract>
+      <t>A DNS client that wants to use a domain name usually needs several
+   RRSets associated with it, such as A and AAAA for addresses, HTTPS
+   for web services, or MX for mail.  Today the client has to decide for
+   itself which RRSets to ask for, and asks for each of them using a
+   specific QTYPE.
+
+   This document specifies BUNDLE, a pseudo query type.  A query with
+   QTYPE=BUNDLE asks the responder to return the RRSets that it
+   considers most useful for the query name, in a single response.  The
+   selection is made by the responder, which may have context about the
+   name that the client lacks.
+
+   Existing DNS software does not handle unknown query types in this
+   range consistently, so initiators discover support before using
+   BUNDLE, and fall back to separate queries whenever a response
+   suggests that support is missing.</t>
+    </abstract>
+  </front>
+</reference>

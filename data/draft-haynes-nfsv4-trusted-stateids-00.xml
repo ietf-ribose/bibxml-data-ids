@@ -1,0 +1,21 @@
+<reference anchor="I-D.haynes-nfsv4-trusted-stateids" target="https://datatracker.ietf.org/doc/html/draft-haynes-nfsv4-trusted-stateids-00">
+  <front>
+    <title>pNFS Trusted Stateid Control Protocol</title>
+    <seriesInfo name="Internet-Draft" value="draft-haynes-nfsv4-trusted-stateids-00"/>
+    <author initials="T." surname="Haynes" fullname="Thomas Haynes"/>
+    <date day="23" month="December" year="2026"/>
+    <abstract>
+      <t>This document specifies a control protocol through which a Parallel
+   NFS (pNFS) metadata server registers and revokes client authorization
+   at data servers.  Three NFSv4.2 operations, TRUST_STATEID,
+   REVOKE_STATEID, and BULK_REVOKE_STATEID, manage authorization
+   identified by stateids chosen by the metadata server.  The protocol
+   includes capability discovery, authenticated control sessions,
+   renewal, and recovery.  This document updates RFC 8435 with a
+   trusted-stateid authorization model for its Flexible File layout
+   type.  It defines how an existing layout carries the registered
+   stateid for ordinary NFSv4 data I/O.  Other layout specifications can
+   define bindings to this protocol.</t>
+    </abstract>
+  </front>
+</reference>

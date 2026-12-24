@@ -1,0 +1,25 @@
+<reference anchor="I-D.dkg-openpgp-compat-2026" target="https://datatracker.ietf.org/doc/html/draft-dkg-openpgp-compat-2026-02">
+  <front>
+    <title>Compatibility Profile 2026 for OpenPGP Certificates</title>
+    <seriesInfo name="Internet-Draft" value="draft-dkg-openpgp-compat-2026-02"/>
+    <author initials="D. K." surname="Gillmor" fullname="Daniel Kahn Gillmor">
+      <organization>American Civil Liberties Union</organization>
+    </author>
+    <date day="23" month="December" year="2026"/>
+    <abstract>
+      <t>This document describes the "Compat 2026" OpenPGP certificate
+   profile.  At the end of 2026, significant doubts arose about the
+   expected strength of some OpenPGP public key algorithms, in
+   particular 256-bit elliptic curves.  This profile is intended for use
+   in environments that need widespread compatibility with peers who
+   have not updated their tooling, but want a stronger security margin
+   than 256-bit elliptic curves.
+
+   For those without these strong backward compatibility needs, use
+   RFC9980.  For backward compatibility, this document recommends using
+   OpenPGP version 4 keys with the NIST P-384 elliptic curve, with an
+   additional post-quantum/traditional hybrid (PQ/T) encryption-capable
+   key that can be used by peers who have updated already.</t>
+    </abstract>
+  </front>
+</reference>
