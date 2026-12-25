@@ -1,0 +1,25 @@
+<reference anchor="I-D.zhangb-cats-ingress-cps-messages" target="https://datatracker.ietf.org/doc/html/draft-zhangb-cats-ingress-cps-messages-00">
+  <front>
+    <title>CATS Ingress Forwarder-to-C-PS Message Specification</title>
+    <seriesInfo name="Internet-Draft" value="draft-zhangb-cats-ingress-cps-messages-00"/>
+    <author initials="B." surname="Zhang" fullname="Bin Zhang">
+      <organization>Pengcheng Laboratory</organization>
+    </author>
+    <date day="25" month="December" year="2026"/>
+    <abstract>
+      <t>This document defines the message structure and interaction semantics
+   between an Ingress CATS-Forwarder and the CATS Path Selector (C-PS)
+   in a centralized CATS control plane as described in
+   [I-D.zhangb-cats-centralized-control-plane].  It specifies eight
+   message types covering the full flow lifecycle — Service Request,
+   Request Acknowledgment, Steering Binding, Binding Status, and Binding
+   Management messages (Keepalive, Revoke, Refresh) — together with a
+   common message header, TLV-based field encoding, and per-message
+   state machine semantics.
+
+   The choice of transport protocol, serialization format, and data-
+   model representation is deployment-specific and outside the scope of
+   this document.</t>
+    </abstract>
+  </front>
+</reference>

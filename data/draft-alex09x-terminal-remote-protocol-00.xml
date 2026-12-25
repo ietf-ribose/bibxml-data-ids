@@ -1,0 +1,25 @@
+<reference anchor="I-D.alex09x-terminal-remote-protocol" target="https://datatracker.ietf.org/doc/html/draft-alex09x-terminal-remote-protocol-00">
+  <front>
+    <title>Terminal Remote Protocol</title>
+    <seriesInfo name="Internet-Draft" value="draft-alex09x-terminal-remote-protocol-00"/>
+    <author initials="A." surname="Panasenko" fullname="Alexander Panasenko">
+      <organization>Independent</organization>
+    </author>
+    <date day="24" month="December" year="2026"/>
+    <abstract>
+      <t>This document describes the Terminal Remote Protocol, which connects
+   a terminal emulator to programs running on terminals of another
+   computer.  Their output reaches the emulator as they print it, and
+   every session can be a window or a tab of its own.  Sessions outlive
+   the connection.  A client can return to one on a new connection and
+   continue the output at the exact byte where it stopped, or get the
+   whole screen again if that is not possible.  Several clients can
+   watch a session while one writes to it.  Clients can keep small
+   shared values with a session, and the arrangement of the sessions in
+   windows, tabs and splits with the server.  Most of this is optional
+   and negotiated.  The protocol runs over any reliable ordered byte
+   stream that authenticates both ends and protects the data on a
+   network, such as an SSH channel.</t>
+    </abstract>
+  </front>
+</reference>
